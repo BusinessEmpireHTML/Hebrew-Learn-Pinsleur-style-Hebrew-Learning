@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 621 recorded so far.
+For a woman: these are the forms a woman says. 0 of 696 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -766,3 +766,83 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `e626a5d101` | זֶה מְעַנְיֵן, אֲבָל זֶה יוֹתֵר טוֹב. | ze meanyén, avál ze yotér tov. | conversation: This one is interesting, but that one is better. |  |
 | `0af440d7b9` | אֲנִי מַסְכִּימָה. זֶה הֲכִי טוֹב. | aní maskíma. ze hachí tov. | conversation: I agree. That's the best. |  |
 | `4b3419418e` | יַאלְלָה, בּוֹא נֵלֵךְ לְבֵית קָפֶה. | yálla, bo neléch lebéit kafé. | conversation: Come on, let's go to a café. |  |
+
+## The alphabet
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `2e0fc6efec` | אָלֶף | álef | name of א (letter) |  |
+| `946632650c` | אִמָּא | íma | example for א: mom |  |
+| `5d968a0d6e` | בֵּית | bet | name of בּ (letter) |  |
+| `139a487551` | בַּיִת | báyit | example for בּ: house |  |
+| `5cee80f8d8` | בֵית | vet | name of ב (letter) |  |
+| `8b1667873f` | חָלָב | chaláv | example for ב: milk |  |
+| `2520817d93` | גִּימֶל | gímel | name of ג (letter) |  |
+| `a176362b6c` | גָּדוֹל | gadól | example for ג: big |  |
+| `2ebd7f1db2` | דָּלֶת | dálet | name of ד (letter) |  |
+| `59a2ebd746` | דָּג | dag | example for ד: fish |  |
+| `80967da2d5` | הֵא | he | name of ה (letter) |  |
+| `1573f736ba` | וָו | vav | name of ו (letter) |  |
+| `befb965126` | וֶרֶד | véred | example for ו: rose |  |
+| `58fb5390f0` | זַיִן | záyin | name of ז (letter) |  |
+| `887c95e369` | זְמַן | zman | example for ז: time |  |
+| `6c0a98e1dc` | חֵית | chet | name of ח (letter) |  |
+| `2706af40ed` | טֵית | tet | name of ט (letter) |  |
+| `e132da98fb` | יוּד | yud | name of י (letter) |  |
+| `3d41ee7cec` | יָד | yad | example for י: hand |  |
+| `e855b058e4` | כַּף | kaf | name of כּ (letter) |  |
+| `9aed0052d9` | כֶּלֶב | kélev | example for כּ: dog |  |
+| `74e548a89b` | כַף | chaf | name of כ (letter) |  |
+| `b7422a5691` | אֹכֶל | óchel | example for כ: food |  |
+| `9b801d379f` | כַף סוֹפִית | chaf sofít | name of ך (letter) |  |
+| `ccb78da8d0` | אֵיךְ | éich | example for ך: how |  |
+| `4e27de9520` | לָמֶד | lámed | name of ל (letter) |  |
+| `2cf36f2c1b` | לֶחֶם | léchem | example for ל: bread |  |
+| `69c9eb7730` | מֵם | mem | name of מ (letter) |  |
+| `e74728ff4f` | מֵם סוֹפִית | mem sofít | name of ם (letter) |  |
+| `c406fcc7f8` | נוּן | nun | name of נ (letter) |  |
+| `19cee9a9f4` | נֵר | ner | example for נ: candle |  |
+| `2d6247e9ee` | נוּן סוֹפִית | nun sofít | name of ן (letter) |  |
+| `bec6cfeb0d` | כֵּן | ken | example for ן: yes |  |
+| `fc3dcaeeb0` | סָמֶךְ | sámech | name of ס (letter) |  |
+| `61c2679591` | סֵפֶר | séfer | example for ס: book |  |
+| `a3c47aa828` | עַיִן | áyin | name of ע (letter) |  |
+| `d4d775406b` | פֵּא | pe | name of פּ (letter) |  |
+| `caaba7a280` | פִּיתָה | píta | example for פּ: pita |  |
+| `7ea01834a7` | פֵא | fe | name of פ (letter) |  |
+| `2521030144` | פֵא סוֹפִית | fe sofít | name of ף (letter) |  |
+| `e541cc1cc6` | כֶּסֶף | késef | example for ף: money |  |
+| `50460edf98` | צָדִי | tsádi | name of צ (letter) |  |
+| `ce63ae2e0b` | צִפּוֹר | tsipór | example for צ: bird |  |
+| `a0e70c3811` | צָדִי סוֹפִית | tsádi sofít | name of ץ (letter) |  |
+| `a45baf7962` | עֵץ | etz | example for ץ: tree |  |
+| `4c18577260` | קוּף | kuf | name of ק (letter) |  |
+| `878319b989` | קָפֶה | kafé | example for ק: coffee |  |
+| `ec7a978eb8` | רֵישׁ | resh | name of ר (letter) |  |
+| `27086f4105` | רֹאשׁ | rosh | example for ר: head |  |
+| `7661fcd8ff` | שִׁין | shin | name of שׁ (letter) |  |
+| `8e61a8cc52` | שִׂין | sin | name of שׂ (letter) |  |
+| `c5b5b9da05` | שָׂמֵחַ | saméach | example for שׂ: happy |  |
+| `b2f4f5e18d` | תָּו | tav | name of ת (letter) |  |
+| `0414680eed` | פַּתָּח | patách | name of ◌ַ (vowel) |  |
+| `082f4720b1` | בַּת | bat | example for ◌ַ: daughter |  |
+| `65c0bdba30` | קָמָץ | kamátz | name of ◌ָ (vowel) |  |
+| `fdb76fc237` | שָׁם | sham | example for ◌ָ: there |  |
+| `04147c9d2c` | סֶגּוֹל | segól | name of ◌ֶ (vowel) |  |
+| `0dde1268fb` | יֶלֶד | yéled | example for ◌ֶ: boy |  |
+| `8e1fc0d189` | צֵירֵה | tzéire | name of ◌ֵ (vowel) |  |
+| `ab7b269e2b` | חִירִיק | chírik | name of ◌ִ (vowel) |  |
+| `7b7c1308be` | מִי | mi | example for ◌ִ: who |  |
+| `769a30ce0a` | חוֹלָם מָלֵא | cholám malé | name of וֹ (vowel) |  |
+| `3c4465347b` | חוֹלָם | cholám | name of ◌ֹ (vowel) |  |
+| `32f976be0d` | לֹא | lo | example for ◌ֹ: no |  |
+| `f27c385269` | שׁוּרוּק | shurúk | name of וּ (vowel) |  |
+| `8dc3b933f4` | הוּא | hu | example for וּ: he |  |
+| `70ef35ba7e` | קֻבּוּץ | kubútz | name of ◌ֻ (vowel) |  |
+| `fe5b767d0e` | שֻׁלְחָן | shulchán | example for ◌ֻ: table |  |
+| `36e8e9b4fb` | שְׁוָא | shva | name of ◌ְ (vowel) |  |
+| `be238c7428` | חֲטַף פַּתָּח | chatáf patách | name of ◌ֲ (vowel) |  |
+| `e4dbb07249` | חֲבֵרָה | chaverá | example for ◌ֲ: friend (a woman) |  |
+| `c909bd874e` | חֲטַף סֶגּוֹל | chatáf segól | name of ◌ֱ (vowel) |  |
+| `fc8c366932` | חֲטַף קָמָץ | chatáf kamátz | name of ◌ֳ (vowel) |  |
+| `3607ebed62` | צָהֳרַיִם | tzohoráyim | example for ◌ֳ: noon |  |

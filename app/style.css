@@ -347,6 +347,10 @@ button.link.who::after { content: ' ▾'; color: var(--muted); }
 .letter-glyph.cls-mid { color: var(--listen); }
 .letter-glyph.cls-high { color: var(--grade); }
 .letter-glyph.cls-low { color: var(--speak); }
+/* Hebrew: letters in the text colour, the end-of-word forms in stone, the vowel points in blue. */
+.letter-glyph.kind-letter { color: var(--text); }
+.letter-glyph.kind-final { color: var(--speak); }
+.letter-glyph.kind-vowel { color: var(--accent); }
 
 /* A letter from the list, enlarged as a card over the page. */
 .sheet { position: fixed; inset: 0; z-index: 20; display: flex; align-items: center; justify-content: center; padding: 16px; background: rgba(0, 0, 0, 0.45); }
@@ -362,6 +366,8 @@ button.link.who::after { content: ' ▾'; color: var(--muted); }
 .card-glyph.cls-mid { border-color: var(--listen); }
 .card-glyph.cls-high { border-color: var(--grade); }
 .card-glyph.cls-low { border-color: var(--speak); }
+.card-glyph.kind-final { border-color: var(--speak); }
+.card-glyph.kind-vowel { border-color: var(--accent); }
 .card-name { font-size: 1.5rem; font-weight: 600; margin: 0 0 6px; }
 .card-example { margin: 10px 0 0; }
 .card-example .thai { font-size: 1.4rem; margin-right: 6px; }

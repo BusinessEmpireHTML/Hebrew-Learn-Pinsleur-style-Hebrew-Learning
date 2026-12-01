@@ -11,6 +11,7 @@ global.window = {};
 const LANG = require('../app/lang.js');
 require('../app/course.js');
 require('../app/dialogues.js');
+require('../app/letters.js');
 
 const ROOT = path.join(__dirname, '..');
 // The same id as tools/generate_audio.py: the first 10 hex characters of the sha1 of the text.
@@ -46,6 +47,13 @@ function list(female) {
     if (d) for (const line of d.lines) add(rows, line.th, line.rom, `conversation: ${line.en}`, !female);
     sections.push({ title: unit.title, rows });
   }
+  // The alphabet: each letter's or vowel's name, and its example word.
+  const rows = [];
+  for (const g of window.LETTERS.groups) for (const it of g.items) {
+    add(rows, it.name, it.rom, `name of ${it.th} (${it.kind === 'vowel' ? 'vowel' : 'letter'})`, false);
+    if (it.example) add(rows, it.example.th, it.example.rom, `example for ${it.th}: ${it.example.en}`, false);
+  }
+  sections.push({ title: 'The alphabet', rows });
   return sections;
 }
 

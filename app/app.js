@@ -1005,11 +1005,25 @@
     b: 'b', p: 'p, like in spin', ph: 'p with a puff of air, like in pin', f: 'f', m: 'm', y: 'y, like in yes',
     r: 'r', l: 'l', w: 'w', h: 'h', silent: 'silent: it carries a vowel',
   };
-  const letterKind = it => (it.cls ? 'letter' : LETTER_GROUPS[it.group].key === 'tones' ? 'tone mark' : 'vowel');
+  // Hebrew (app/letters.js): kind is 'letter', 'final' (the form at the end of a word) or 'vowel'.
+  const letterKind = it => (it.kind === 'vowel' ? 'vowel' : it.kind === 'final' ? 'final letter' : 'letter');
+  const letterRom = th => LETTERS_ALL.find(x => x.th === th)?.rom || th;
+  // Put text that mixes English and Hebrew into el, each Hebrew run in its own right-to-left span,
+  // so "sounds like ע · אִמָּא íma" keeps its order.
+  function setMixed(el, str) {
+    el.textContent = '';
+    for (const part of str.split(/([\u0591-\u05F4\uFB1D-\uFB4F◌]+(?:[\s\u0591-\u05F4\uFB1D-\uFB4F◌]*[\u0591-\u05F4\uFB1D-\uFB4F◌])?)/)) {
+      if (!part) continue;
+      if (/[\u05D0-\u05EA◌]/.test(part)) { const sp = document.createElement('span'); sp.lang = LANG.code; sp.dir = LANG.dir; sp.textContent = part; el.append(sp); }
+      else el.append(part);
+    }
+  }
   // Shown under the letter: "k · chicken · middle class · rare"
-  const letterDesc = it => [it.cls && it.sound, it.word, it.cls ? `${CLASS_NAMES[it.cls]} class` : it.en, it.note].filter(Boolean).join(' · ');
+  const letterDesc = it => [it.sound, it.kind === 'final' ? `${it.base} at the end of a word` : it.final && `at the end of a word: ${it.final}`,
+    it.same && `sounds like ${it.same}`, it.note].filter(Boolean).join(' · ');
   // What the narrator says about it.
-  const letterSay = it => (it.cls ? `${SOUND_SAY[it.sound] || it.sound}. ${it.word}. ${CLASS_NAMES[it.cls]} class.` : `${it.say}.`) + (it.note ? ` ${it.note}.` : '');
+  const letterSay = it => `${it.say}.` + (it.same ? ` It sounds the same as ${letterRom(it.same)}.` : '')
+    + (it.final ? ` At the end of a word it is written differently: ${letterRom(it.final)}.` : '') + (it.note ? ` ${it.note[0].toUpperCase() + it.note.slice(1)}.` : '');
   let glyphOn = false;
   // The letter itself, big, in place of the orb ('?' while it is hidden; null puts the orb back).
   function showGlyph(text) {
@@ -1030,7 +1044,7 @@
     if (!name || (lyric && !lyric.box && lyric.glyph !== glyph)) hideLyric();
     showGlyph(glyph);
     ui.prompt.textContent = lyricShown() ? '' : name || '';
-    ui.peek.textContent = desc || '';
+    setMixed(ui.peek, desc || '');
   }
   async function sayLetter(it, folder) {
     currentText = it.name; currentFolder = folder;
@@ -1194,7 +1208,7 @@
         row.setAttribute('role', 'button');
         row.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLetterCard(it); } };
         const glyph = document.createElement('span');
-        glyph.className = 'letter-glyph' + (it.cls ? ` cls-${it.cls}` : '');
+        glyph.className = `letter-glyph kind-${it.kind}`;
         glyph.lang = LANG.code;
         glyph.textContent = it.th;
         const text = document.createElement('span');
@@ -1203,7 +1217,7 @@
         name.textContent = it.rom;
         const r = document.createElement('span');
         r.className = 'muted small vocab-rom';
-        r.textContent = letterDesc(it) + (it.example ? ` · ${it.example.th} ${it.example.rom}, ${it.example.en}` : '');
+        setMixed(r, letterDesc(it) + (it.example ? ` · ${it.example.th} ${it.example.rom}, ${it.example.en}` : ''));
         text.append(name, r);
         const dot = document.createElement('span');
         dot.className = `dot ${strength(it.id)}`;
@@ -1226,9 +1240,9 @@
   function openLetterCard(it) {
     cardLetter = it;
     $('cardGlyph').textContent = it.th;
-    $('cardGlyph').className = 'card-glyph' + (it.cls ? ` cls-${it.cls}` : '');
+    $('cardGlyph').className = `card-glyph kind-${it.kind}`;
     $('cardName').textContent = it.rom;
-    $('cardDesc').textContent = letterDesc(it);
+    setMixed($('cardDesc'), letterDesc(it));
     const ex = $('cardExample');
     ex.innerHTML = '';
     ex.hidden = !it.example;
@@ -2691,6 +2705,7 @@
   }
   // Letter card: the tones a consonant gives (its class's row of the chart), or what a tone mark does on each class.
   function renderCardTones(it) {
+    if (!TONES.CHART.cols.length) { $('cardTones').hidden = true; return; } // no tones in this language
     const box = $('cardTones');
     box.textContent = '';
     const isMark = !it.cls && LETTER_GROUPS[it.group].key === 'tones';
@@ -3088,7 +3103,11 @@
 
   // Letters › Read: a phrase already known by ear, in Thai script; read it, then pick its meaning.
   const readId = id => 'T:' + id;
-  const canRead = it => !it.letter && /[ก-ฮ]/.test(thOf(it)) && thOf(it).replace(/[^฀-๿]/g, '').length > 1;
+  const canRead = it => !it.letter && /[\u05D0-\u05EA]/.test(thOf(it)) && thOf(it).replace(LANG.notLetters, '').length > 1;
+  // Hebrew is read with vowel points first. Once a phrase has been read right for a week or more, it comes
+  // back without them, the way Hebrew is really printed.
+  const readPlain = it => (store.items[readId(it.id)]?.interval || 0) >= 7;
+  const readText = it => (readPlain(it) ? LANG.stripPoints(thOf(it)) : thOf(it));
   const readDue = () => ALL.filter(it => store.items[readId(it.id)] && store.items[readId(it.id)].due <= Date.now())
     .sort((a, b) => store.items[readId(a.id)].due - store.items[readId(b.id)].due);
   const readFresh = () => ALL.filter(it => store.items[it.id] && !store.items[readId(it.id)] && canRead(it))
@@ -3103,10 +3122,10 @@
       const trials = [...due.map(it => ({ it, review: true })), ...fresh.map(it => ({ it, review: false }))];
       const total = trials.length;
       const right = await drillRound(trials, async t => {
-        const text = thOf(t.it);
+        const text = readText(t.it), plain = readPlain(t.it);
         currentText = null;
-        stage('speak', 'Read aloud', '');
-        ask('Read it aloud, then pick what it means.');
+        stage('speak', plain ? 'Read aloud · no vowel points' : 'Read aloud', '');
+        ask(plain ? 'No vowel points this time, the way Hebrew is printed. Read it aloud, then pick what it means.' : 'Read it aloud, then pick what it means.');
         ui.readText.textContent = text;
         ui.readText.hidden = false;
         // Wrong answers: other phrases of about the same length.
@@ -3140,14 +3159,8 @@
   // Front: the letter. Back: its sound, said by the voice the way Thai children learn it (ก = กอ),
   // and for a consonant what it turns into at the end of a syllable. Self-rated: Again / Got it.
   // Scores are kept per letter as "D:ls:<letter>", so a missed one comes up more often.
-  const SOUND_ENDS = { k: 'กขฃคฅฆ', t: 'จชซฎฏฐฑฒดตถทธศษส', p: 'บปพฟภ', n: 'ญณนรลฬ', ng: 'ง', m: 'ม', y: 'ย', w: 'ว' };
-  const soundEnd = th => Object.keys(SOUND_ENDS).find(k => SOUND_ENDS[k].includes(th));
-  const SOUND_CARDS = LETTERS_ALL.filter(it => LETTER_GROUPS[it.group].key !== 'tones').map(it => ({
-    it, key: 'ls:' + it.th,
-    said: it.name.split(' ')[it.cls ? 0 : 1],                 // กอ ไก่ -> กอ, สระ อา -> อา
-    saidRom: it.cls ? it.rom.split(' ')[0] : '',
-    sound: it.cls ? it.sound : it.rom.replace(/^sà-rà /, '').replace(/ \(.*/, ''),
-  }));
+  // Hebrew: the back of the card says the letter's name, then a word that starts with (or shows) it.
+  const SOUND_CARDS = LETTERS_ALL.map(it => ({ it, key: 'ls:' + it.th, said: it.name, saidRom: it.rom, sound: it.sound }));
   const SOUND_ROUND = 15, SOUND_NEW = 6;
   const soundTried = c => tallyOf(c.key).n > 0;
   // A round: the next few new letters in the order they are taught, then the ones that need it most.
@@ -3162,21 +3175,17 @@
     const it = c.it;
     ui.reveal.textContent = '';
     ui.reveal.append(h('p', 'sound-big', c.sound));
-    if (it.cls) {
-      const say = SOUND_SAY[it.sound];
-      if (say && say !== it.sound) ui.reveal.append(h('p', null, say.startsWith(it.sound + ', ') ? say.slice(it.sound.length + 2) : say)); // "k, like in sky": the k is already there, big
-      const end = soundEnd(it.th);
-      ui.reveal.append(h('p', 'sound-end', end ? `At the end of a syllable: ${end}` : 'Not used at the end of a syllable'));
-      const name = h('p', 'rom');
-      name.append(h('span', null, it.name, 'th'), ` ${it.rom} · ${it.word} · ${CLASS_NAMES[it.cls]} class`);
-      ui.reveal.append(name);
-    } else {
-      ui.reveal.append(h('p', null, it.en));
-      if (it.example) {
-        const ex = h('p', 'rom');
-        ex.append(h('span', null, it.example.th, 'th'), ` ${it.example.rom} · ${it.example.en}`);
-        ui.reveal.append(ex);
-      }
+    const desc = it.say.split('. ')[0];
+    if (desc.toLowerCase() !== it.sound) ui.reveal.append(h('p', null, desc.startsWith(it.sound + ', ') ? desc.slice(it.sound.length + 2) : desc));
+    const more = it.kind === 'final' ? `The form of ${it.base} at the end of a word` : it.final ? `At the end of a word: ${it.final}` : it.same ? `Sounds the same as ${it.same}` : '';
+    if (more) { const m = h('p', 'sound-end'); setMixed(m, more); ui.reveal.append(m); }
+    const name = h('p', 'rom');
+    name.append(h('span', null, it.name, 'th'), ` ${it.rom}`);
+    ui.reveal.append(name);
+    if (it.example) {
+      const ex = h('p', 'rom');
+      ex.append(h('span', null, it.example.th, 'th'), ` ${it.example.rom} · ${it.example.en}`);
+      ui.reveal.append(ex);
     }
     ui.reveal.hidden = false;
   }
@@ -3201,7 +3210,7 @@
               soundFront = true;
               ui.glyph.classList.add('tap');
               stage('speak', 'Say its sound', '');
-              ask(c.it.cls ? 'What sound does this letter make?' : 'What sound does this vowel make?');
+              ask(c.it.kind === 'vowel' ? 'What sound does this vowel make?' : 'What sound does this letter make?');
               await pickChoice(['Show the sound'], 'pair');
               flipped = true;
             }
@@ -3245,7 +3254,7 @@
     $('startSounds').textContent = `▶  Start · ${n} cards`;
     $('soundStats').textContent = tried.length
       ? `${tried.length} of ${SOUND_CARDS.length} sounds started · ${Math.round((all.ok / all.n) * 100)}% got first time` + (fresh ? ` · ${fresh} new this round` : '')
-      : `${SOUND_CARDS.length} sounds: 44 consonants and 28 vowels, a few new ones each round`;
+      : `${SOUND_CARDS.length} cards: the letters, their final forms and the vowels, a few new ones each round`;
     const box = $('soundGroups');
     box.textContent = '';
     LETTER_GROUPS.forEach((g, gi) => {

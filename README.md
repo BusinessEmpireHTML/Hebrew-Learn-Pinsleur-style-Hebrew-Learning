@@ -33,6 +33,10 @@ as a man or a woman.
   ([app/dialogues.js](app/dialogues.js)): the conversation at natural speed, each line built up from
   its end, saying the line before you hear it, lines coming back at growing intervals, and the
   conversation again at the end.
+- **Letters** teaches the alphabet the same way: each letter and vowel point pops up big while you
+  hear its name and sound ([app/letters.js](app/letters.js)). **Sounds** is flashcards for the sounds,
+  and **Read** shows phrases you already know by ear in Hebrew letters, first with vowel points, then
+  without.
 - **Follow along:** while Hebrew plays, the text and its romanization are shown, right to left, with the
   word being spoken lit up. Tap a word to hear it on its own and see what it means.
 
@@ -62,8 +66,13 @@ course can mix both while recordings come in.
   Talk conversation. It covers greetings, numbers and shekels, the café, food, shopping, directions,
   buses and taxis, the airport, the hotel, family, free time, days and time, weather, feelings, health,
   the phone, Shabbat and holidays, faith, reactions, around town, problems and opinions.
-- **Next:** the alphabet with niqqud (Phase 3), then listening drills, roots and songs (Phase 4). The
-  Letters, Listen and Song tabs are switched off until they have Hebrew content.
+- **Phase 3 (done, needs native review):** the alphabet. The 22 letters, the dot pairs
+  (בּ b / ב v, כּ k / כ ch, פּ p / פ f, שׁ sh / שׂ s), the five final forms and the vowel points, as
+  flashcards with each one's name, sound and an example word. Letters › Sounds drills the sounds;
+  Letters › Read shows phrases you know by ear, with vowel points at first and in everyday spelling
+  without them once you read a phrase well. A [printable alphabet chart](printables/alphabet.html).
+- **Next:** listening drills, roots and songs (Phase 4). The Listen and Song tabs are switched off until
+  they have Hebrew content.
 
 **Every phrase still needs checking by a native speaker.** [docs/REVIEW.md](docs/REVIEW.md) explains
 what to check and lists the phrases to look at first.
@@ -77,6 +86,7 @@ index.html              the app (the home page)
 app/lang.js             everything about Hebrew the engine needs: codes, voices, gender forms
 app/course.js           course content: units and phrases  ← add material here
 app/dialogues.js        a conversation for each unit's Talk lesson
+app/letters.js          the alphabet: letters, final forms, vowel points
 app/lexicon.js          the meaning of each word, for the word card (tools/check_course.js finds missing ones)
 app/etymology.js        where words come from (becomes the roots explorer)
 app/native-audio.js     which phrases have native recordings (written by tools/add_native.py)
