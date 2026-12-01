@@ -36,7 +36,7 @@
       }).join('');
     },
     // Where synced progress is stored. Empty: sync is off. Deploy worker/ (see its README) and put its URL here.
-    syncUrl: '',
+    syncUrl: 'https://learn-hebrew-sync.businessempire767.workers.dev',
 
     // Gendered words, written inline in the course text:
     //   {רוֹצֶה|רוֹצָה}  the speaker's form: male | female

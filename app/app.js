@@ -2362,7 +2362,9 @@
     else $('syncStatus').textContent = `Syncing as ${profile}…`;
     renderChip();
   }
-  const snapshot = () => JSON.stringify({ name: S.name, items: store.items, log: store.log, secs: store.secs, lessons: store.lessons, songs: store.songs, settings: S });
+  // A device that is not set up yet (no gender chosen) sends no settings, so it never wipes the
+  // learner's real settings from the server; it takes them from there instead.
+  const snapshot = () => JSON.stringify({ name: S.name, items: store.items, log: store.log, secs: store.secs, lessons: store.lessons, songs: store.songs, ...(S.gender ? { settings: S } : {}) });
   async function api(method, body) {
     const r = await fetch(`${SYNC_URL}/u/${encodeURIComponent(profile)}`, {
       method, cache: 'no-store',
@@ -2460,7 +2462,8 @@
   renderMyLink();
   pullFolder();
   renderSync();
-  pushNow();
+  // A new device for this learner pulls first; one already in use pushes what it has (and gets the rest back).
+  if (S.gender) pushNow(); else pullNow();
   connectLive();
   // Coming back to the app (e.g. after practising on the other device): pull the latest.
   document.addEventListener('visibilitychange', () => {

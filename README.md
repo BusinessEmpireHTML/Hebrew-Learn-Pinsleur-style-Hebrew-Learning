@@ -95,8 +95,8 @@ course can mix both while recordings come in.
   to 38 (100 phrases): the past and the future, want to / need to / can, a day's routine, the verb
   patterns that sound alike, but / because / if, already / never, and telling a story, each with a Talk
   conversation and new sentences.
-- **Not yet:** songs (the Song tab is switched off), and sync between devices (needs its own server,
-  see Publishing).
+- **Sync between devices (done):** the same personal link on a phone and a laptop shares progress, live.
+- **Not yet:** songs (the Song tab is switched off).
 
 **Every phrase still needs checking by a native speaker.** [docs/REVIEW.md](docs/REVIEW.md) explains
 what to check and lists the phrases to look at first.
@@ -163,9 +163,12 @@ so every push to `main` goes live. Any other static host works too.
 
 Personal links (`<site>/dana`) work through the 404 page, which turns them into the app opened as that learner.
 
-Sync between devices runs on a small Cloudflare Worker (`worker/`). Its address goes in `syncUrl` in
-`app/lang.js`, and the site's address in `ALLOWED_ORIGINS` in `worker/wrangler.toml`. Without it, progress
-is saved in the browser, and *More › Offline & sync* has a backup file.
+**Sync between devices** runs on a small Cloudflare Worker (`worker/`), deployed at
+`learn-hebrew-sync.businessempire767.workers.dev` (its address is `syncUrl` in `app/lang.js`). It only
+accepts requests from the sites in `ALLOWED_ORIGINS` in `worker/wrangler.toml`. A learner's progress is
+kept under the name in their personal link, so the same link on a phone and a laptop shares progress,
+live. There are no passwords: the link is the key (the app adds a random code to each name, like
+`dana-ys1k`). To redeploy after changing the worker: `cd worker && npm install && npx wrangler deploy`.
 
 ## License
 

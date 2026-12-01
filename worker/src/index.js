@@ -88,7 +88,8 @@ function merge(base, add) {
   for (const k of ['lessons', 'songs']) {
     for (const [id, v] of Object.entries(add[k] || {})) out[k][id] = Math.max(out[k][id] || 0, +v || 0);
   }
-  if (add.settings) out.settings = { ...(base.settings || {}), ...add.settings };
+  // Settings: the saving device's, but a blank value (a device not set up yet) never replaces a real one.
+  if (add.settings) out.settings = { ...(base.settings || {}), ...Object.fromEntries(Object.entries(add.settings).filter(([, v]) => v != null && v !== '')) };
   if (add.name) out.name = add.name;
   return out;
 }
