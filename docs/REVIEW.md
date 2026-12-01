@@ -21,6 +21,13 @@ You can open an issue or a pull request on GitHub, or simply write to **heber.ga
 with the phrase id (like `how-are-you`) and your correction. This is a volunteer project; volunteers
 are not paid.
 
+Also worth a look:
+
+- **The alphabet** in [app/letters.js](../app/letters.js): letter names, sounds and example words.
+- **New sentences** in [app/drills.js](../app/drills.js): short sentences built from known words.
+- **Sound pairs** in [app/tones.js](../app/tones.js): pairs of words one sound apart (חֵן / הֵן).
+- **Roots** in [app/etymology.js](../app/etymology.js): is each word really from that root?
+
 ## Please check these first
 
 These are the phrases the author is least sure of:

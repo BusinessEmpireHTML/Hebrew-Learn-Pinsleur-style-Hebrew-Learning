@@ -11,6 +11,8 @@ const LANG = require('../app/lang.js');
 require('../app/course.js');
 require('../app/dialogues.js');
 require('../app/lexicon.js');
+require('../app/drills.js');
+require('../app/etymology.js');
 
 const errors = [], warnings = [];
 const err = (where, msg) => errors.push(`${where}: ${msg}`);
@@ -71,6 +73,33 @@ for (const [key, d] of Object.entries(window.DIALOGUES)) {
   });
 }
 for (const u of window.COURSE.units) if (!window.DIALOGUES[u.key]) warn(u.key, 'no Talk conversation');
+// New sentences (drills.js): the same checks as phrases, and not a copy of a taught phrase.
+const taught = new Set(window.COURSE.units.flatMap(u => u.items.map(it => LANG.fillForms(it.th, false, false).replace(/[.!?]$/, ''))));
+for (const set of window.SENTENCES || []) {
+  if (!unitKeys.has(set.unit)) err(`sentences ${set.unit}`, 'no unit with this key');
+  if (set.items.length < 4) warn(`sentences ${set.unit}`, 'a set needs at least four sentences');
+  set.items.forEach(([th, rom, en], i) => {
+    const where = `sentences ${set.unit} #${i + 1}`;
+    if (!en) err(where, 'no English');
+    checkPair(where, th, rom, ALL4);
+    if (taught.has(LANG.fillForms(th, false, false).replace(/[.!?]$/, ''))) warn(where, 'this is a taught phrase, not a new sentence');
+  });
+}
+// Roots (etymology.js): every word has the root's letters, in order (weak letters may drop out).
+const FINAL = { 'ך': 'כ', 'ם': 'מ', 'ן': 'נ', 'ף': 'פ', 'ץ': 'צ' };
+const letters = s => [...s.replace(/[^\u05D0-\u05EA]/g, '')].map(c => FINAL[c] || c);
+for (const r of window.ROOTS || []) {
+  // A doubled root letter (פ־ל־ל) is often written once, with a dot: count it once.
+  const strong = letters(r.root).filter(c => !'אהוי'.includes(c)).filter((c, i, a) => c !== a[i - 1]);
+  for (const [th, rom, en] of r.words) {
+    const where = `root ${r.root}: ${th}`;
+    if (!rom || !en) err(where, 'needs a romanization and a meaning');
+    let at = 0;
+    const ls = letters(th);
+    for (const c of strong) { const k = ls.indexOf(c, at); if (k < 0) { warn(where, `does not contain ${c} of the root`); break; } at = k + 1; }
+    if (!POINTS.test(th)) warn(where, 'no vowel points');
+  }
+}
 for (const [w, where] of used) if (!window.LEXICON[w]) err(where, `no meaning in lexicon.js for ${w}`);
 for (const w of Object.keys(window.LEXICON)) if (!used.has(w)) warn('lexicon.js', `not used in the course: ${w}`);
 

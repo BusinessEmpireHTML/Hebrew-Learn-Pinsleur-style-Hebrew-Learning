@@ -582,3 +582,18 @@ button.link.who::after { content: ' ▾'; color: var(--muted); }
 .letter-tip b { font-size: 1.15rem; color: var(--text); font-weight: 500; }
 .wc-tone .letter-row { justify-content: flex-start; }
 .wc-tone .letter-tip { text-align: left; }
+
+/* Roots: Words › Roots and the word card's family of words. */
+.root-list { display: grid; gap: 10px; }
+.root-card { padding: 12px 14px; }
+.root-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: 0 0 8px; }
+.root-letters { font-size: 1.6rem; font-weight: 700; color: var(--accent); }
+.root-en { color: var(--muted); }
+.wc-root { font-weight: 700; color: var(--accent); }
+.root-card .wc-parts { flex-wrap: wrap; }
+/* Listen › To him or to her?: the two forms, the one heard marked. */
+.gender-form { margin: 6px 0; padding: 6px 10px; border-radius: 10px; border: 1px solid var(--border); }
+.gender-form.heard { border-color: var(--accent); background: var(--accent-soft); }
+.gender-form .thai { font-size: 1.3rem; margin: 0 6px; }
+/* A short Hebrew word or root inside English text stays in one piece. */
+p > span[lang="he"] { white-space: nowrap; }

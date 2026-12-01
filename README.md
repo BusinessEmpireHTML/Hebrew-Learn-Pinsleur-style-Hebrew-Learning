@@ -37,6 +37,10 @@ as a man or a woman.
   hear its name and sound ([app/letters.js](app/letters.js)). **Sounds** is flashcards for the sounds,
   and **Read** shows phrases you already know by ear in Hebrew letters, first with vowel points, then
   without.
+- **Listen** is practice the app marks for you, nothing self-rated: who a phrase is said to, sound pairs
+  ([app/tones.js](app/tones.js)), and new sentences made only of known words ([app/drills.js](app/drills.js)).
+- **Roots** ([app/etymology.js](app/etymology.js)): most Hebrew words grow from a three-letter root.
+  Words › Roots lists the families, and a tapped word shows its own.
 - **Follow along:** while Hebrew plays, the text and its romanization are shown, right to left, with the
   word being spoken lit up. Tap a word to hear it on its own and see what it means.
 
@@ -71,8 +75,12 @@ course can mix both while recordings come in.
   flashcards with each one's name, sound and an example word. Letters › Sounds drills the sounds;
   Letters › Read shows phrases you know by ear, with vowel points at first and in everyday spelling
   without them once you read a phrase well. A [printable alphabet chart](printables/alphabet.html).
-- **Next:** listening drills, roots and songs (Phase 4). The Listen and Song tabs are switched off until
-  they have Hebrew content.
+- **Phase 4 (done except songs, needs native review):** Listen, practice the app marks. *To him or to
+  her?* asks who a phrase is said to; *Tricky sounds* plays one of two words an English ear mixes up
+  (ch / h / k, sh / s / ts, r / l, one vowel apart); *New sentences* (63 of them, 14 sets) are never
+  taught, only built from words you know. **Words › Roots** shows 27 families of words on the same
+  three-letter root, and tapping a word in the follow-along text shows its root and family.
+- **Next:** songs. The Song tab is switched off until there is one.
 
 **Every phrase still needs checking by a native speaker.** [docs/REVIEW.md](docs/REVIEW.md) explains
 what to check and lists the phrases to look at first.
@@ -88,7 +96,9 @@ app/course.js           course content: units and phrases  ← add material here
 app/dialogues.js        a conversation for each unit's Talk lesson
 app/letters.js          the alphabet: letters, final forms, vowel points
 app/lexicon.js          the meaning of each word, for the word card (tools/check_course.js finds missing ones)
-app/etymology.js        where words come from (becomes the roots explorer)
+app/etymology.js        where words come from, and the roots with their families of words
+app/tones.js            the sound pairs for Listen › Tricky sounds (Hebrew has no tones)
+app/drills.js           new sentences for Listen › New sentences
 app/native-audio.js     which phrases have native recordings (written by tools/add_native.py)
 app/app.js              player, scheduling, speech, sessions (from the Thai course)
 app/style.css

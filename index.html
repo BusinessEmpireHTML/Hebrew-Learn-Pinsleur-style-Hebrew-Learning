@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Learn Hebrew by Ear</title>
   <meta name="description" content="Free audio-first modern Hebrew course: listen, recall out loud, and review with spaced repetition. No reading required.">
-  <link rel="stylesheet" href="app/style.css?v=4">
+  <link rel="stylesheet" href="app/style.css?v=5">
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#1f4fa3">
   <link rel="icon" type="image/png" href="app/icons/icon-192.png">
@@ -49,8 +49,15 @@
     <section id="words" class="view" hidden>
       <nav class="seg" role="tablist" aria-label="Words">
         <button role="tab" data-pane="learn">Learn</button>
+        <button role="tab" data-pane="roots">Roots</button>
         <button role="tab" data-pane="progress">Progress</button>
       </nav>
+      <div class="pane" data-pane="roots" role="tabpanel" hidden>
+        <p class="eyebrow">Words · families of words</p>
+        <h1 class="next-title">Roots</h1>
+        <p class="small">Most Hebrew words are built on a root of three letters that carries a core meaning. Change the vowels and add letters around it, and you get a family of words: <span lang="he" dir="rtl">פ־ת־ח</span>, opening, gives <span lang="he" dir="rtl">פָּתוּחַ</span> patúach, open, and <span lang="he" dir="rtl">מַפְתֵּחַ</span> maftéach, a key. Know the root and you can often guess a new word. Tap a word to hear it. A word with a root also shows its family when you tap it in the follow-along text.</p>
+        <div id="rootList" class="root-list"></div>
+      </div>
       <div class="pane" data-pane="learn" role="tabpanel">
         <p class="eyebrow"><button id="whoName" class="link who" title="Switch learner" aria-label="Switch learner"></button> · <span id="statStreak">0</span>-day streak</p>
         <h1 class="next-title" id="nextUp"></h1>
@@ -120,9 +127,8 @@
       <div id="songList"></div>
     </section>
 
-    <!-- The Listen and Song tabs, and the Letters › Tones pane, are switched off (their buttons are hidden)
-         until they have Hebrew content: listening drills come in Phase 4. Their text below is still the
-         Thai course's. -->
+    <!-- The Song tab and the Letters › Tones pane are switched off (their buttons are hidden): Hebrew has
+         no tones, and songs are not written yet. Their text below is still the Thai course's. -->
     <!-- Letters: the script, as flashcards with spaced repetition -->
     <section id="letters" class="view" hidden>
       <nav class="seg" role="tablist" aria-label="Letters">
@@ -212,6 +218,13 @@
       <p class="eyebrow">Listen · the app checks every answer</p>
       <h1>Train your ear</h1>
       <div class="card">
+        <h2 class="card-title">To him or to her?</h2>
+        <p class="small">A phrase plays. Is it said to a man or to a woman? Listen for the ending: <span lang="he" dir="rtl">מָה שְׁלוֹמְךָ</span> ma shlomchá is to a man, <span lang="he" dir="rtl">מָה שְׁלוֹמֵךְ</span> ma shloméch to a woman. Then hear both side by side.</p>
+        <div id="earGenderStats" class="drill-stats"></div>
+        <button id="startEarGender" class="primary wide-btn">▶&nbsp; Start · 15 questions</button>
+      </div>
+      <!-- Thai only (tones): kept for the engine, never shown -->
+      <div class="card" hidden>
         <h2 class="card-title">Hear the tone</h2>
         <p class="small">A word plays, in one of the two voices. Pick its tone, or pick which of two or three look-alike words it was. Then see the spelling that gives that tone.</p>
         <div id="earToneStats" class="drill-stats"></div>
@@ -219,7 +232,7 @@
       </div>
       <div class="card">
         <h2 class="card-title">Tricky sounds</h2>
-        <p class="small">Pairs that sound alike to an English ear: p and ph, short and long vowels, n and ng, the cut-off k, t, p at the end of a word. Which one did you hear?</p>
+        <p class="small">Pairs that sound alike to an English ear: ch and h, ch and k, sh, s and ts, r and l, and words one vowel apart. Which one did you hear?</p>
         <div id="earSoundStats" class="drill-stats"></div>
         <button id="startEarSound" class="primary wide-btn">▶&nbsp; Start · 20 questions</button>
       </div>
@@ -320,7 +333,8 @@
           <p class="small"><b>Words</b> is audio flashcards with spaced repetition. Every phrase has two cards: <i>What does this mean?</i> trains your ear, <i>How do you say…?</i> trains your mouth. Each card comes back just before you'd forget it. Rate it Again, Good or Easy; <b>Auto</b> hides the buttons, marks everything OK and keeps going. <b>I know this</b> skips a phrase for a week. <b>Learn</b> next to a unit in the list starts that unit now (and the daily Start carries on with it); <b>Replay</b> runs a finished unit again as practice, without changing when its words come back.</p>
           <p class="small"><b>Him or her?</b> Hebrew words change with who is speaking and who is listening. The course teaches your own forms (I speak as, in Settings) and the forms for the person you're talking to (I'm talking to). When a phrase depends on the listener, the question says so: <i>how are you? (to a woman)</i>.</p>
           <p class="small"><b>Letters</b> teaches the Hebrew alphabet the same way: each letter and vowel point pops up big while you hear its name and sound. <b>Letters › Sounds</b> is flashcards for the sound each one makes. <b>Letters › Read</b> shows phrases you already know by ear in Hebrew letters, with vowel points at first and later without.</p>
-          <p class="small"><b>Coming later:</b> listening drills the app marks for you, and songs.</p>
+          <p class="small"><b>Listen</b> is practice the app marks for you. <i>To him or to her?</i> plays a phrase and asks who it is said to. <i>Tricky sounds</i> plays one of two words that sound alike to an English ear. <i>New sentences</i> plays a sentence you have never heard, made from words you know, and asks what it means.</p>
+          <p class="small"><b>Words › Roots</b> shows families of words built on the same three-letter root.</p>
           <p class="small"><b>Talk</b> is a Pimsleur-style lesson for each unit, about 20–30 minutes, no buttons needed:</p>
           <ol class="small">
             <li><b>Opening conversation</b> between Avi and Noa at natural speed. Just listen.</li>
@@ -416,7 +430,7 @@
   <nav id="tabbar" class="tabbar" hidden>
     <button data-tab="words"><span aria-hidden="true">≡</span>Words</button>
     <button data-tab="talk"><span aria-hidden="true">❝</span>Talk</button>
-    <button data-tab="ear" hidden><span aria-hidden="true">∿</span>Listen</button>
+    <button data-tab="ear"><span aria-hidden="true">∿</span>Listen</button>
     <button data-tab="song" hidden><span aria-hidden="true">♪</span>Song</button>
     <button data-tab="letters"><span aria-hidden="true" lang="he" dir="rtl">א</span>Letters</button>
     <button data-tab="more"><span aria-hidden="true">⋯</span>More</button>
@@ -427,18 +441,18 @@
     <div id="wordCardBody"></div>
   </div>
 
-  <script src="app/lang.js?v=4"></script>
-  <script src="app/course.js?v=4"></script>
-  <script src="app/dialogues.js?v=4"></script>
-  <script src="app/songs.js?v=4"></script>
-  <script src="app/letters.js?v=4"></script>
-  <script src="app/audio-manifest.js?v=4"></script>
-  <script src="app/audio-timing.js?v=4"></script>
-  <script src="app/native-audio.js?v=4"></script>
-  <script src="app/etymology.js?v=4"></script>
-  <script src="app/lexicon.js?v=4"></script>
-  <script src="app/tones.js?v=4"></script>
-  <script src="app/drills.js?v=4"></script>
-  <script src="app/app.js?v=4"></script>
+  <script src="app/lang.js?v=5"></script>
+  <script src="app/course.js?v=5"></script>
+  <script src="app/dialogues.js?v=5"></script>
+  <script src="app/songs.js?v=5"></script>
+  <script src="app/letters.js?v=5"></script>
+  <script src="app/audio-manifest.js?v=5"></script>
+  <script src="app/audio-timing.js?v=5"></script>
+  <script src="app/native-audio.js?v=5"></script>
+  <script src="app/etymology.js?v=5"></script>
+  <script src="app/lexicon.js?v=5"></script>
+  <script src="app/tones.js?v=5"></script>
+  <script src="app/drills.js?v=5"></script>
+  <script src="app/app.js?v=5"></script>
 </body>
 </html>

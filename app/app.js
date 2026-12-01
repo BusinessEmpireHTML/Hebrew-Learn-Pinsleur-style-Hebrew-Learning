@@ -357,7 +357,7 @@
       paintLyric(-1);
       // Tap a word (Thai or romanization) to hear it on its own and see what it means. Words with a
       // story behind them (app/etymology.js) are marked with a dotted underline.
-      words.forEach(w => { if (ETYMOLOGY[w.word]) w.th.classList.add('ety'); });
+      words.forEach(w => { if (ETYMOLOGY[w.word] || ROOT_OF.has(w.word)) w.th.classList.add('ety'); });
       words.forEach((w, i) => [w.th, ...w.rom].forEach(sp => {
         sp.classList.add('tap');
         sp.setAttribute('role', 'button');
@@ -549,6 +549,10 @@
   }
   // ---------- word card: meaning and origin of a tapped word ----------
   const ETYMOLOGY = window.ETYMOLOGY || {};
+  // Roots (app/etymology.js): each word of a family points to its root.
+  const ROOTS = window.ROOTS || [];
+  const ROOT_OF = new Map();
+  for (const r of ROOTS) for (const [th] of r.words) if (!ROOT_OF.has(th)) ROOT_OF.set(th, r);
   const LEXICON = window.LEXICON || {}; // every spoken word: { en, match, note } (app/lexicon.js)
   // Meanings of single words, from the course (both polite forms) and the songs.
   const MEANING = new Map();
@@ -614,6 +618,23 @@
       body.append(row);
     }
     if (info?.note) body.append(el('p', 'wc-note', info.note));
+    // The word's root and the rest of its family, each one tappable.
+    const root = ROOT_OF.get(word);
+    if (root) {
+      const lab = el('p', 'wc-label');
+      lab.append('Root ', el('span', 'wc-root', root.root, 'th'), ` · ${root.en}`);
+      body.append(lab);
+      const fam = el('div', 'wc-parts wc-family');
+      for (const [th, r, en] of root.words) {
+        if (th === word) continue;
+        const b = el('button', 'wc-part');
+        b.append(el('span', 'wc-part-th', th, 'th'), el('span', 'wc-part-rom', r), el('span', 'wc-part-en', en));
+        b.title = 'Play';
+        b.onclick = () => say(th, b);
+        fam.append(b);
+      }
+      body.append(fam);
+    }
     $('wordCard').hidden = false;
   }
   function followLyric() {
@@ -3272,6 +3293,80 @@
     });
   }
 
+  // Words › Roots: every root with its family; tap a word to hear it.
+  function renderRoots() {
+    const box = $('rootList');
+    if (!box || box.childElementCount) return;
+    for (const r of ROOTS) {
+      const card = h('div', 'card root-card');
+      const head = h('p', 'root-head');
+      head.append(h('span', 'root-letters', r.root, 'th'), h('span', 'root-en', r.en));
+      card.append(head);
+      if (r.note) card.append(h('p', 'muted small', r.note));
+      const fam = h('div', 'wc-parts');
+      for (const [th, rom, en] of r.words) {
+        const b = h('button', 'wc-part');
+        b.append(h('span', 'wc-part-th', th, 'th'), h('span', 'wc-part-rom', rom), h('span', 'wc-part-en', en));
+        b.title = 'Play';
+        b.onclick = () => {
+          silence(); endPlayback?.();
+          const mine = ++wordRun;
+          b.classList.add('now');
+          playRecorded(th, voiceFolder(), undefined, false)
+            .then(ok => ok || mine !== wordRun ? 0 : rawSpeak(th, 'th', S.thaiRate))
+            .finally(() => b.classList.remove('now'));
+        };
+        fam.append(b);
+      }
+      card.append(fam);
+      box.append(card);
+    }
+  }
+
+  // Listen › To him or to her?: a phrase with listener forms ({>…|…}) plays; was it said to a man or
+  // to a woman? The voice is either one, since the voice is the speaker, not the listener.
+  const GENDER_POOL = ALL.filter(it => /\{>/.test(it.th));
+  const plainEn = it => it.en.replace(/ \(to a (man|woman)\)$/, '');
+  function startEarGender() {
+    return runDrill('To him or to her?', async () => {
+      const trials = [];
+      let prev = null;
+      for (let k = 0; k < 15; k++) {
+        const it = weighted(GENDER_POOL.filter(x => x !== prev), x => need('eg:' + x.id));
+        prev = it;
+        trials.push({ it, lf: Math.random() < 0.5 });
+      }
+      const right = await drillRound(trials, async t => {
+        const folder = Math.random() < 0.5 ? 'male' : 'female';
+        stage('listen', 'Listen', '');
+        ask('Is this said to a man or to a woman?');
+        await sayHidden(fillAs(t.it.th, false, folder === 'female', t.lf), folder);
+        stage('speak', 'Tap to hear again');
+        const got = await pickChoice(['To a man', 'To a woman'], 'pair');
+        const ok = (got === 1) === t.lf;
+        markChoices(t.lf ? 1 : 0, got);
+        tally('eg:' + t.it.id, ok);
+        tally('eg:' + (t.lf ? 'f' : 'm'), ok);
+        return { ok, folder };
+      }, async (t, res) => {
+        const f = res.folder === 'female';
+        const forms = [false, true].map(lf => ({ th: fillAs(t.it.th, false, f, lf), rom: fillAs(t.it.rom, true, f, lf) }));
+        verdict(res.ok, `${res.ok ? 'Right' : 'Not quite'}: it was said to a ${t.lf ? 'woman' : 'man'}`);
+        stage('listen', 'Listen', plainEn(t.it), forms[+t.lf].rom);
+        ui.reveal.textContent = '';
+        forms.forEach((x, k) => {
+          const row = h('p', 'gender-form' + (k === +t.lf ? ' heard' : ''));
+          row.append(h('b', null, k ? 'To a woman: ' : 'To a man: '), h('span', 'thai', x.th, 'th'), ` ${x.rom}`);
+          ui.reveal.append(row);
+        });
+        ui.reveal.hidden = false;
+        ask('Listen to both, side by side.');
+        await playSideBySide(forms, res.folder);
+      });
+      await drillEnd(right, trials.length, right === trials.length ? 'All of them. Well done.' : 'The phrases you missed will come up more often.');
+    });
+  }
+
   // The drills' home screens: how each has gone so far.
   function statChip(label, key, icon) {
     const t = tallyOf(key);
@@ -3284,12 +3379,16 @@
   function renderDrills() {
     renderTones();
     renderSounds();
+    renderRoots();
+    const eg = $('earGenderStats');
+    eg.textContent = '';
+    eg.append(statChip('To a man', 'eg:m'), statChip('To a woman', 'eg:f'));
     const et = $('earToneStats');
     et.textContent = '';
     for (const t of TONE_LIST) et.append(statChip(TONE_LABEL[t], 'et:' + t, toneIcon(t)));
     const es = $('earSoundStats');
     es.textContent = '';
-    const kinds = { puff: 'Puff of air', start: 'First sound', length: 'Short or long', vowel: 'Vowels', end: 'Last sound' };
+    const kinds = { throat: 'ch, h or k', sibilant: 'sh, s or ts', rl: 'r or l', vowel: 'Vowels' };
     for (const [kind, label] of Object.entries(kinds)) {
       const tot = TONES.SOUNDS.filter(s => s.kind === kind).map(s => tallyOf('es:' + s.key)).reduce((a, b) => ({ n: a.n + b.n, ok: a.ok + b.ok }), { n: 0, ok: 0 });
       const c = h('span', 'drill-stat' + (tot.n >= 4 && tot.ok / tot.n < 0.6 ? ' weak' : ''));
@@ -3314,6 +3413,7 @@
     $('readEstimate').textContent = n ? `${n} phrases · about ${Math.max(1, Math.round(n * 0.35))} min` : going ? 'Come back tomorrow, or learn more words.' : 'Reading starts from the phrases you have learned in Words.';
   }
   $('startEarTone').onclick = startEarTone;
+  $('startEarGender').onclick = startEarGender;
   $('startEarSound').onclick = startEarSound;
   $('startSentences').onclick = startSentences;
   $('startSounds').onclick = () => startSounds();
