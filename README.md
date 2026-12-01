@@ -157,10 +157,24 @@ It trims the silence, evens out the volume and converts each file (needs ffmpeg)
 
 ## Publishing
 
-GitHub Pages can serve the app from the `main` branch. Sync between devices is off: to turn it on,
-deploy `worker/` to Cloudflare (`npx wrangler deploy` in that folder, after setting your site in
-`ALLOWED_ORIGINS` in `wrangler.toml`) and put its URL in `syncUrl` in `app/lang.js`. Until then progress
-is saved in the browser, and *More › Offline & sync* has a backup file.
+The app is plain static files: there is nothing to build. Any static host works.
+
+**Netlify** (settings are in [netlify.toml](netlify.toml)):
+
+- *From GitHub:* in Netlify, **Add new site › Import an existing project**, pick this repository, and
+  deploy. Leave the build command empty and the publish directory as it is. Every push to `main`
+  then redeploys by itself.
+- *Without GitHub:* drag this folder onto [app.netlify.com/drop](https://app.netlify.com/drop).
+
+**GitHub Pages:** repository **Settings › Pages**, source **Deploy from a branch**, branch `main`,
+folder `/ (root)`. On a free GitHub plan the repository must be public.
+
+Personal links (`<site>/dana`) work on both: the 404 page turns them into the app opened as that learner.
+
+Sync between devices is off: to turn it on, deploy `worker/` to Cloudflare (`npx wrangler deploy` in that
+folder, after setting your site's address in `ALLOWED_ORIGINS` in `wrangler.toml`) and put its URL in
+`syncUrl` in `app/lang.js`. Until then progress is saved in the browser, and *More › Offline & sync* has
+a backup file.
 
 ## License
 

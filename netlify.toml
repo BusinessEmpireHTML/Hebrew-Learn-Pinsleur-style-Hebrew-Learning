@@ -1,0 +1,36 @@
+# Netlify: the app is plain static files, so there is nothing to build. Publish this folder as it is.
+# Connect the repository in Netlify (Add new site › Import an existing project), or drag this folder
+# onto app.netlify.com/drop. Missing pages fall through to 404.html, which turns personal links
+# (<site>/dana) into the app opened as that learner.
+[build]
+  publish = "."
+  command = ""
+
+# The app checks these for updates: always fetch them fresh.
+[[headers]]
+  for = "/version.json"
+  [headers.values]
+    Cache-Control = "no-cache"
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "no-cache"
+[[headers]]
+  for = "/"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+# Computer-voice recordings never change (a new phrase gets a new file name), so phones can keep them.
+# Native recordings (audio/native/) can be replaced under the same name, so they keep the default.
+[[headers]]
+  for = "/audio/male/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+[[headers]]
+  for = "/audio/female/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
