@@ -21,7 +21,7 @@ You can help by:
 - **Checking phrases** for natural, everyday wording: [docs/REVIEW.md](docs/REVIEW.md) explains how.
 - **Voicing a conversation** as one of the two people in a Talk lesson.
 
-To volunteer, write to **heber.galindo6@gmail.com**. Say how you'd like to help and whether you'd record
+To volunteer, write to **hebrewlearning505@gmail.com**. Say how you'd like to help and whether you'd record
 as a man or a woman.
 
 ## How to use it

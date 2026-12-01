@@ -1,7 +1,7 @@
 # Contributing
 
 Corrections, new phrases and native speaker recordings are welcome. Open an issue or a pull request,
-or write to heber.galindo6@gmail.com.
+or write to hebrewlearning505@gmail.com.
 
 ## Conventions
 

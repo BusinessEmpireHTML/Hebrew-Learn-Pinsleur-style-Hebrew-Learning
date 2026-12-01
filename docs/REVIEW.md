@@ -17,7 +17,7 @@ For each phrase, please check:
 4. **Romanization and stress.** The stressed vowel is marked: shalóm, bóker. Is the stress right?
 5. **The English meaning** and the short notes the narrator reads.
 
-You can open an issue or a pull request on GitHub, or simply write to **heber.galindo6@gmail.com**
+You can open an issue or a pull request on GitHub, or simply write to **hebrewlearning505@gmail.com**
 with the phrase id (like `how-are-you`) and your correction. This is a volunteer project; volunteers
 are not paid.
 
