@@ -96,7 +96,10 @@ course can mix both while recordings come in.
   patterns that sound alike, but / because / if, already / never, and telling a story, each with a Talk
   conversation and new sentences.
 - **Sync between devices (done):** the same personal link on a phone and a laptop shares progress, live.
-- **Not yet:** songs (the Song tab is switched off).
+- **Songs (done):** five songs whose words are free to use: Hevenu Shalom Aleichem, Hine Ma Tov
+  (Psalm 133:1), Shalom Chaverim, Hava Nagila (words from 1918) and Lo Yisa Goy (Isaiah 2:4). Each is
+  taught line by line, its key words join Words, and it links to the song sung. A modern song can be
+  added only with its writer's permission ([app/songs.js](app/songs.js) explains how).
 
 **Every phrase still needs checking by a native speaker.** [docs/REVIEW.md](docs/REVIEW.md) explains
 what to check and lists the phrases to look at first.

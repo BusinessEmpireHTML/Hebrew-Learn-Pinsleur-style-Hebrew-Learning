@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Learn Hebrew by Ear</title>
   <meta name="description" content="Free audio-first modern Hebrew course: listen, recall out loud, and review with spaced repetition. No reading required.">
-  <link rel="stylesheet" href="app/style.css?v=7">
+  <link rel="stylesheet" href="app/style.css?v=8">
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#1f4fa3">
   <link rel="icon" type="image/png" href="app/icons/icon-192.png">
@@ -129,14 +129,14 @@
     <!-- Song: learn lyrics -->
     <section id="song" class="view" hidden>
       <h1>Song</h1>
-      <p class="muted small">Learn a song line by line: key words, each line built from the end, then "what comes next?" chaining, then the whole song. Finally sing it with the recording.</p>
+      <p class="muted small">Learn a song line by line: its key words, each line built from the end, then "what comes next?", then the whole song spoken. Then hear it sung and sing along. These are traditional songs and Bible verses, free for everyone to sing.</p>
       <label class="check"><input id="songRom" type="checkbox" checked> Show romanization and meaning</label>
       <p id="songIntro" class="muted small" hidden>No songs yet.</p>
       <div id="songList"></div>
     </section>
 
-    <!-- The Song tab and the Letters › Tones pane are switched off (their buttons are hidden): Hebrew has
-         no tones, and songs are not written yet. Their text below is still the Thai course's. -->
+    <!-- The Letters › Tones pane is switched off (its button is hidden): Hebrew has no tones. Its text below
+         is still the Thai course's. -->
     <!-- Letters: the script, as flashcards with spaced repetition -->
     <section id="letters" class="view" hidden>
       <nav class="seg" role="tablist" aria-label="Letters">
@@ -348,6 +348,7 @@
           <p class="small"><b>Letters</b> teaches the Hebrew alphabet the same way: each letter and vowel point pops up big while you hear its name and sound. <b>Letters › Sounds</b> is flashcards for the sound each one makes. <b>Letters › Read</b> shows phrases you already know by ear in Hebrew letters, with vowel points at first and later without.</p>
           <p class="small"><b>Listen</b> is practice the app marks for you. <i>To him or to her?</i> plays a phrase and asks who it is said to. <i>Tricky sounds</i> plays one of two words that sound alike to an English ear. <i>New sentences</i> plays a sentence you have never heard, made from words you know, and asks what it means.</p>
           <p class="small"><b>Words › Roots</b> shows families of words built on the same three-letter root.</p>
+          <p class="small"><b>Song</b> teaches a song line by line, by ear, then links to it sung. A song's key words also join Words.</p>
           <p class="small"><b>Talk</b> is a Pimsleur-style lesson for each unit, about 20–30 minutes, no buttons needed:</p>
           <ol class="small">
             <li><b>Opening conversation</b> between Avi and Noa at natural speed. Just listen.</li>
@@ -444,7 +445,7 @@
     <button data-tab="words"><span aria-hidden="true">≡</span>Words</button>
     <button data-tab="talk"><span aria-hidden="true">❝</span>Talk</button>
     <button data-tab="ear"><span aria-hidden="true">∿</span>Listen</button>
-    <button data-tab="song" hidden><span aria-hidden="true">♪</span>Song</button>
+    <button data-tab="song"><span aria-hidden="true">♪</span>Song</button>
     <button data-tab="letters"><span aria-hidden="true" lang="he" dir="rtl">א</span>Letters</button>
     <button data-tab="more"><span aria-hidden="true">⋯</span>More</button>
   </nav>
@@ -472,18 +473,18 @@
     <div id="wordCardBody"></div>
   </div>
 
-  <script src="app/lang.js?v=7"></script>
-  <script src="app/course.js?v=7"></script>
-  <script src="app/dialogues.js?v=7"></script>
-  <script src="app/songs.js?v=7"></script>
-  <script src="app/letters.js?v=7"></script>
-  <script src="app/audio-manifest.js?v=7"></script>
-  <script src="app/audio-timing.js?v=7"></script>
-  <script src="app/native-audio.js?v=7"></script>
-  <script src="app/etymology.js?v=7"></script>
-  <script src="app/lexicon.js?v=7"></script>
-  <script src="app/tones.js?v=7"></script>
-  <script src="app/drills.js?v=7"></script>
-  <script src="app/app.js?v=7"></script>
+  <script src="app/lang.js?v=8"></script>
+  <script src="app/course.js?v=8"></script>
+  <script src="app/dialogues.js?v=8"></script>
+  <script src="app/songs.js?v=8"></script>
+  <script src="app/letters.js?v=8"></script>
+  <script src="app/audio-manifest.js?v=8"></script>
+  <script src="app/audio-timing.js?v=8"></script>
+  <script src="app/native-audio.js?v=8"></script>
+  <script src="app/etymology.js?v=8"></script>
+  <script src="app/lexicon.js?v=8"></script>
+  <script src="app/tones.js?v=8"></script>
+  <script src="app/drills.js?v=8"></script>
+  <script src="app/app.js?v=8"></script>
 </body>
 </html>

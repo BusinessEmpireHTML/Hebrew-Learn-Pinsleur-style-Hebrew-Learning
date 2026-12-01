@@ -10,6 +10,7 @@ global.window = {};
 const LANG = require('../app/lang.js');
 require('../app/course.js');
 require('../app/dialogues.js');
+require('../app/songs.js'); // adds each song's words as a unit
 require('../app/lexicon.js');
 require('../app/drills.js');
 require('../app/etymology.js');
@@ -48,7 +49,7 @@ const unitKeys = new Set();
 for (const unit of window.COURSE.units) {
   if (unitKeys.has(unit.key)) err(unit.key, 'unit key used twice');
   unitKeys.add(unit.key);
-  if (!unit.level) warn(unit.key, 'no level (A1 / A2)');
+  if (!unit.level && !unit.song) warn(unit.key, 'no level (A1 / A2)');
   for (const it of unit.items) {
     const where = `${unit.key}/${it.id}`;
     if (ids.has(it.id)) err(where, 'phrase id used twice');
@@ -72,7 +73,16 @@ for (const [key, d] of Object.entries(window.DIALOGUES)) {
     checkPair(`dialogue ${key} line ${i + 1}`, l.th, l.rom, [[false, true], [true, false]]);
   });
 }
-for (const u of window.COURSE.units) if (!window.DIALOGUES[u.key]) warn(u.key, 'no Talk conversation');
+for (const u of window.COURSE.units) if (!u.song && !window.DIALOGUES[u.key]) warn(u.key, 'no Talk conversation');
+// Songs (songs.js): every lyric line like a phrase, and each gloss word really in its line.
+for (const song of window.SONGS || []) {
+  for (const sec of song.sections || []) sec.lines.forEach((l, i) => {
+    const where = `song ${song.id} ${sec.name} line ${i + 1}`;
+    if (!l.en) err(where, 'no English');
+    checkPair(where, l.th, l.rom, [[false, false]]);
+    for (const [en, he] of l.gloss || []) for (const w of [].concat(he)) if (!l.th.includes(w)) err(where, `gloss word ${w} (${en}) is not in the line`);
+  });
+}
 // New sentences (drills.js): the same checks as phrases, and not a copy of a taught phrase.
 const taught = new Set(window.COURSE.units.flatMap(u => u.items.map(it => LANG.fillForms(it.th, false, false).replace(/[.!?]$/, ''))));
 for (const set of window.SENTENCES || []) {
