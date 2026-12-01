@@ -597,3 +597,25 @@ button.link.who::after { content: ' ▾'; color: var(--muted); }
 .gender-form .thai { font-size: 1.3rem; margin: 0 6px; }
 /* A short Hebrew word or root inside English text stays in one piece. */
 p > span[lang="he"] { white-space: nowrap; }
+
+/* Words › Today: the next things to do, in order. */
+.today { margin-top: 16px; padding: 14px 16px 10px; }
+.today-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.today-head .card-title { margin: 0; }
+.today-steps { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 10px; }
+.today-steps li { display: grid; grid-template-columns: 26px 1fr auto; gap: 10px; align-items: center; }
+.today-steps .num { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-size: .8rem; font-weight: 700;
+  border: 2px solid var(--border); color: var(--muted); }
+.today-steps li.now .num { border-color: var(--accent); background: var(--accent); color: var(--accent-text); }
+.today-steps li.done .num { border-color: var(--ok); color: var(--ok); }
+.today-steps li.done .what { color: var(--muted); }
+.today-steps .what { min-width: 0; font-size: .92rem; }
+.today-steps .what b { display: block; }
+.today-steps .what span { color: var(--muted); font-size: .85rem; }
+.today-steps .opt { font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-left: 6px; font-weight: 600; }
+.today-steps button { white-space: nowrap; }
+/* The short guide. */
+.guide-card { text-align: left; }
+.guide-card h2 { margin: 4px 0 12px; font-size: 1.3rem; padding-right: 36px; }
+.guide-steps { padding-left: 20px; margin: 0 0 12px; display: grid; gap: 10px; }
+.guide-card .wide-btn { width: 100%; margin-top: 8px; }

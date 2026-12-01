@@ -1637,6 +1637,7 @@
   function show(view, pane) {
     hideWordCard();
     if (view === 'home') view = tab;
+    if (view === 'words' && S.gender && !S.guideSeen && !inSession) setTimeout(() => { if (!S.guideSeen && !inSession) openGuide(); }, 400);
     // A tab whose button is hidden has no content for this language yet (index.html): open Words.
     if (document.querySelector(`#tabbar [data-tab="${view}"]`)?.hidden) { view = 'words'; pane = undefined; }
     if (TABS.includes(view)) tab = view;
@@ -1734,6 +1735,7 @@
     $('startLettersReview').textContent = lDue ? `Review only · ${lDue} cards` : 'No reviews due';
     $('startLettersNew').textContent = lFresh ? `New letters only · ${lFresh}` : 'No new letters';
     $('lettersEstimate').textContent = lDue || lFresh ? `About ${Math.max(1, Math.round(lDue * 0.3 + lFresh * 0.7))} min` : 'All done for today. Come back tomorrow.';
+    renderToday();
     renderLessons();
     renderSongs();
     renderProgress();
@@ -1743,6 +1745,53 @@
     renderChip();
     syncSettings();
   }
+  // Words › Today: what to do next, in order. One main thing (Words), then the Talk lesson for a unit
+  // whose words are learned, then the optional extras once they are worth doing.
+  function renderToday() {
+    const box = $('todaySteps');
+    if (!box) return;
+    box.textContent = '';
+    const today = store.log[dayKey()] || 0;
+    const due = dueIds().length, unit = nextWordsUnit();
+    const steps = [];
+    const wordsDone = !due && today >= 10;
+    steps.push({
+      done: wordsDone,
+      what: wordsDone ? 'Words: done for today' : 'Words: press Start',
+      why: wordsDone ? `${today} cards today. More new words are there if you want them.` : `About ${Math.max(5, Math.min(20, Math.round(Math.min(due, 30) * 0.4 + 10)))} minutes, every day.`,
+      go: wordsDone ? null : ['Start', () => $('start').click()],
+    });
+    // The Talk lesson for the first unit whose words are learned and whose lesson is not done.
+    const ready = UNITS.findIndex(u => DIALOGUES[u.key] && !store.lessons[u.key] && unitLearned(u.key));
+    if (ready >= 0) steps.push({ what: `Talk: ${lessonName(ready)}`, why: `You know its words now. About ${8 + DIALOGUES[UNITS[ready].key].lines.length * 2} minutes, hands free.`, go: ['Go', () => { S.talkUnit = ready; save(); show('talk'); }] });
+    else if (unit != null) steps.push({ later: true, what: 'Talk: after this unit', why: `Its lesson opens when you've learned the words of ${UNITS[unit].title.replace(/^Unit \d+ · /, '')}.` });
+    // Letters from the second unit on, and Listen once there is something to practise.
+    const learnedUnits = UNITS.filter(u => unitLearned(u.key)).length;
+    if (learnedUnits >= 1 && nextLetterGroup() != null || dueIds(true).length) steps.push({ optional: true, what: 'Letters', why: 'Five minutes to learn to read.', go: ['Go', () => show('letters', 'learn')] });
+    if (openSentences().length >= 4) steps.push({ optional: true, what: 'Listen', why: 'Quick practice the app marks for you.', go: ['Go', () => show('ear')] });
+    const first = steps.findIndex(x => !x.done && !x.later);
+    steps.forEach((x, k) => {
+      const li = h('li', x.done ? 'done' : k === first ? 'now' : '');
+      li.append(h('span', 'num', x.done ? '✓' : String(k + 1)));
+      const what = h('span', 'what');
+      const b = h('b', null, x.what);
+      if (x.optional) b.append(h('span', 'opt', 'optional'));
+      what.append(b, h('span', null, x.why));
+      li.append(what);
+      if (x.go) { const btn = h('button', k === first ? 'primary' : '', x.go[0]); btn.onclick = x.go[1]; li.append(btn); } else li.append(h('span'));
+      box.append(li);
+    });
+  }
+  // The short guide: once after setup, and whenever asked for.
+  function openGuide() { $('guide').hidden = false; $('guideDone').focus(); }
+  function closeGuide() { $('guide').hidden = true; if (!S.guideSeen) { S.guideSeen = true; save(); } }
+  $('openGuide').onclick = openGuide;
+  $('openGuide2').onclick = openGuide;
+  $('guideDone').onclick = closeGuide;
+  $('guideClose').onclick = closeGuide;
+  $('guide').onclick = e => { if (e.target === $('guide')) closeGuide(); };
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('guide').hidden) { closeGuide(); e.stopImmediatePropagation(); } }, true);
+
   // Talk lessons in two tabs, A1 and A2; the tab shows the level, so no headings in the lists.
   function renderLessons() {
     const lists = { A1: $('lessonListA1'), A2: $('lessonListA2') };

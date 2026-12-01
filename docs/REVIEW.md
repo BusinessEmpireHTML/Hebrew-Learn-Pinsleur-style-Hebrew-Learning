@@ -27,6 +27,7 @@ Also worth a look:
 - **New sentences** in [app/drills.js](../app/drills.js): short sentences built from known words.
 - **Sound pairs** in [app/tones.js](../app/tones.js): pairs of words one sound apart (חֵן / הֵן).
 - **Roots** in [app/etymology.js](../app/etymology.js): is each word really from that root?
+- **A2 (Units 29 to 38)** in [app/course.js](../app/course.js): past and future forms, and the verb patterns (בִּנְיָנִים) taught by ear.
 
 ## Please check these first
 

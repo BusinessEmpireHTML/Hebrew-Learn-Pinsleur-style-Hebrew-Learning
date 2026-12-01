@@ -100,4 +100,35 @@ window.SENTENCES = [
     ['זֶה חָשׁוּב מְאוֹד', 'ze chashúv meód', "It's very important."],
     ['אֲנִי {מַעֲדִיף|מַעֲדִיפָה} תֵּה', 'aní {maadíf|maadífa} te', 'I prefer tea.'],
   ] },
+  { unit: 'past-1', items: [
+    ['אָכַלְתִּי לֶחֶם', 'achálti léchem', 'I ate bread.'],
+    ['קָנִיתִי קָפֶה', 'kaníti kafé', 'I bought coffee.'],
+    ['הָלַכְתִּי לַשּׁוּק', 'haláchti lashúk', 'I went to the market.'],
+    ['הָיִיתִי בַּשּׁוּק', 'hayíti bashúk', 'I was at the market.'],
+    ['לֹא יָשַׁנְתִּי טוֹב', 'lo yashánti tov', "I didn't sleep well."],
+  ] },
+  { unit: 'past-2', items: [
+    ['הוּא הָיָה בְּאֵילַת', 'hu hayá beeilát', 'He was in Eilat.'],
+    ['הִיא הָלְכָה לַיָּם', 'hi halchá layám', 'She went to the beach.'],
+    ['הוּא אָכַל פָלָאפֶל', 'hu achál faláfel', 'He ate falafel.'],
+    ['מָה הִיא אָכְלָה?', 'ma hi achlá?', 'What did she eat?'],
+  ] },
+  { unit: 'future-1', items: [
+    ['מָחָר אֵלֵךְ לַיָּם', 'machár eléch layám', "Tomorrow I'll go to the beach."],
+    ['מָחָר אֶקְנֶה לֶחֶם', 'machár ekné léchem', "Tomorrow I'll buy bread."],
+    ['נֹאכַל בַּשּׁוּק', 'nochál bashúk', "We'll eat at the market."],
+    ['אֶהְיֶה בִּירוּשָׁלַיִם בְּעוֹד שָׁבוּעַ', 'ehyé birushaláyim beód shavúa', "I'll be in Jerusalem in a week."],
+  ] },
+  { unit: 'infinitives', items: [
+    ['אֲנִי {רוֹצֶה|רוֹצָה} לִקְנוֹת לֶחֶם', 'aní {rotzé|rotzá} liknót léchem', 'I want to buy bread.'],
+    ['אֲנִי {צָרִיךְ|צְרִיכָה} לִישׁוֹן', 'aní {tzarích|tzrichá} lishón', 'I need to sleep.'],
+    ['אֲנִי לֹא {יָכוֹל|יְכוֹלָה} לֶאֱכוֹל בָּשָׂר', 'aní lo {yachól|yecholá} leechól basár', "I can't eat meat."],
+    ['אָסוּר לֶאֱכוֹל פֹּה', 'asúr leechól po', "You can't eat here."],
+  ] },
+  { unit: 'already-never', items: [
+    ['כְּבָר הָיִיתִי בְּאֵילַת', 'kvar hayíti beeilát', "I've already been to Eilat."],
+    ['אַף פַּעַם לֹא אָכַלְתִּי פָלָאפֶל', 'af páam lo achálti faláfel', "I've never eaten falafel."],
+    ['עוֹד לֹא אָכַלְתִּי', 'od lo achálti', "I haven't eaten yet."],
+    ['אֲנִי תָּמִיד {שָׂמֵחַ|שְׂמֵחָה}', 'aní tamíd {saméach|smechá}', "I'm always happy."],
+  ] },
 ];

@@ -24,6 +24,15 @@ You can help by:
 To volunteer, write to **heber.galindo6@gmail.com**. Say how you'd like to help and whether you'd record
 as a man or a woman.
 
+## How to use it
+
+1. **Every day: Words.** Press Start. About 15 minutes.
+2. **After each unit: Talk.** Its lesson puts the words in a conversation. Hands free, 20 to 30 minutes.
+3. **From week two: Letters.** Five minutes to learn to read.
+4. **When you have spare minutes: Listen.**
+
+The **Today** card on the Words tab always says what's next. See [docs/FIRST-MONTH.md](docs/FIRST-MONTH.md).
+
 ## The method
 
 - **Words** is audio flashcards with spaced repetition (like Anki). Every phrase has two cards:
@@ -80,7 +89,14 @@ course can mix both while recordings come in.
   (ch / h / k, sh / s / ts, r / l, one vowel apart); *New sentences* (63 of them, 14 sets) are never
   taught, only built from words you know. **Words › Roots** shows 27 families of words on the same
   three-letter root, and tapping a word in the follow-along text shows its root and family.
-- **Next:** songs. The Song tab is switched off until there is one.
+- **Phase 5 (in progress):** a short **How to use** guide (shown once after setup, and from Words and
+  Help) and a **Today** card on Words that says what to do next, in order, so the app never feels like
+  too much. [docs/FIRST-MONTH.md](docs/FIRST-MONTH.md) has a suggested first month. **A2**, Units 29
+  to 38 (100 phrases): the past and the future, want to / need to / can, a day's routine, the verb
+  patterns that sound alike, but / because / if, already / never, and telling a story, each with a Talk
+  conversation and new sentences.
+- **Not yet:** songs (the Song tab is switched off), and sync between devices (needs its own server,
+  see Publishing).
 
 **Every phrase still needs checking by a native speaker.** [docs/REVIEW.md](docs/REVIEW.md) explains
 what to check and lists the phrases to look at first.

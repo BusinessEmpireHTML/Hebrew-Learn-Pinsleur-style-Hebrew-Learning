@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 696 recorded so far.
+For a man: these are the forms a man says. 0 of 893 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -767,6 +767,254 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `5c9cf83883` | אֲנִי מַסְכִּים. זֶה הֲכִי טוֹב. | aní maskím. ze hachí tov. | conversation: I agree. That's the best. |  |
 | `47892800d9` | יַאלְלָה, בּוֹאִי נֵלֵךְ לְבֵית קָפֶה. | yálla, bói neléch lebéit kafé. | conversation: Come on, let's go to a café. |  |
 
+## Unit 29 · What I did
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `6c51a0c2e6` | אָכַלְתִּי | achálti | I ate |  |
+| `c41efb3595` | הָלַכְתִּי | haláchti | I went |  |
+| `cdef2c447e` | הָיִיתִי | hayíti | I was |  |
+| `18a0e9ee52` | הָיִיתִי בִּירוּשָׁלַיִם | hayíti birushaláyim | I was in Jerusalem |  |
+| `d66b7d9670` | בִּירוּשָׁלַיִם | birushaláyim | part of: I was in Jerusalem |  |
+| `6257af78a3` | רָאִיתִי | raíti | I saw |  |
+| `084c9bf85e` | קָנִיתִי לֶחֶם | kaníti léchem | I bought bread |  |
+| `2cf36f2c1b` | לֶחֶם | léchem | part of: I bought bread |  |
+| `cf86e97ec5` | עָבַדְתִּי אֶתְמוֹל | avádti etmól | I worked yesterday |  |
+| `536a0f826b` | יָשַׁנְתִּי טוֹב | yashánti tov | I slept well |  |
+| `6da04ec45b` | שָׁמַעְתִּי | shamáti | I heard |  |
+| `dbf3a79aa7` | אָכַלְנוּ | achálnu | we ate |  |
+| `77ef80bcfb` | הָלַכְנוּ לַיָּם | haláchnu layám | we went to the beach |  |
+| `ed5c96d984` | בֹּקֶר טוֹב! מָה עָשִׂית בְּסוֹף הַשָּׁבוּעַ? | bóker tov! ma asít besóf hashavúa? | conversation: Good morning! What did you do at the weekend? |  |
+| `70867e8e82` | הָיִיתִי בִּירוּשָׁלַיִם. | hayíti birushaláyim. | conversation: I was in Jerusalem. |  |
+| `f0d16dafc1` | רָאִיתִי אֶת הַכּוֹתֶל, וְאָכַלְתִּי בַּשּׁוּק. | raíti et hakótel, veachálti bashúk. | conversation: I saw the Western Wall, and I ate at the market. |  |
+| `83cae27144` | וָאוּ! וּבְשַׁבָּת? | váu! uveshabát? | conversation: Wow! And on Shabbat? |  |
+| `be7d69f90c` | הָלַכְנוּ לַיָּם, וְיָשַׁנְתִּי טוֹב. | haláchnu layám, veyashánti tov. | conversation: We went to the beach, and I slept well. |  |
+
+## Unit 30 · What did you do?
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `2bd418c97d` | אָכַלְתָּ? | achálta? | did you eat? (to a man) |  |
+| `a4e9b9b9d8` | אָכַלְתְּ? | achált? | did you eat? (to a woman) |  |
+| `74eb44237b` | מָה עָשִׂיתָ? | ma asíta? | what did you do? (to a man) |  |
+| `34c7e8d64a` | מָה עָשִׂית? | ma asít? | what did you do? (to a woman) |  |
+| `db60e054e9` | אֵיפֹה הָיִיתָ? | éifo hayíta? | where were you? (to a man) |  |
+| `72ea083d13` | אֵיפֹה הָיִית? | éifo hayít? | where were you? (to a woman) |  |
+| `e712b3ebc2` | רָאִיתָ? | raíta? | did you see? (to a man) |  |
+| `2a0ef45b8d` | רָאִית? | raít? | did you see? (to a woman) |  |
+| `5955504816` | הוּא אָכַל | hu achál | he ate |  |
+| `9fa65c1678` | הִיא אָכְלָה | hi achlá | she ate |  |
+| `90eb886026` | הוּא הָלַךְ | hu halách | he went |  |
+| `1254b75083` | הִיא הָלְכָה | hi halchá | she went |  |
+| `87cfc49fe8` | הָיָה כֵּיף | hayá kef | it was fun |  |
+| `993a7b12c4` | הָיָה מְעוּלֶה | hayá meulé | it was great |  |
+| `54791affb4` | הָיִיתִי בְּאֵילַת, עִם הַמִּשְׁפָּחָה. | hayíti beeilát, im hamishpachá. | conversation: I was in Eilat, with the family. |  |
+| `58d84fc8c3` | מָה עָשִׂית שָׁם? | ma asít sham? | conversation: What did you do there? |  |
+| `07b0dd11bd` | הָלַכְנוּ לַיָּם כָּל יוֹם. | haláchnu layám kol yom. | conversation: We went to the beach every day. |  |
+| `36be83ec40` | וְהָיָה כֵּיף? | vehayá kef? | conversation: And was it fun? |  |
+| `b0a567c6b0` | הָיָה מְעוּלֶה! | hayá meulé! | conversation: It was great! |  |
+
+## Unit 31 · What I will do
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `d5674e0804` | אֲנִי אֵלֵךְ | aní eléch | I'll go |  |
+| `1d5e112dad` | אֲנִי אֶהְיֶה שָׁם | aní ehyé sham | I'll be there |  |
+| `16b2a1fe26` | אֶהְיֶה שָׁם | ehyé sham | part of: I'll be there |  |
+| `30c02b72a6` | אֲנִי אָבוֹא | aní avó | I'll come |  |
+| `7499316dd5` | אֲנִי אֶקְנֶה אֶת זֶה | aní ekné et ze | I'll buy it |  |
+| `b6d96627c3` | אֶקְנֶה אֶת זֶה | ekné et ze | part of: I'll buy it |  |
+| `2f98f838b8` | אֲנִי אֶתְקַשֵּׁר אֵלֶיךָ | aní etkashér eléicha | I'll call you (to a man) |  |
+| `d3af9b681f` | אֶתְקַשֵּׁר אֵלֶיךָ | etkashér eléicha | part of: I'll call you |  |
+| `c7389806bb` | אֲנִי אֶתְקַשֵּׁר אֵלַיִךְ | aní etkashér eláyich | I'll call you (to a woman) |  |
+| `d8dc2eb49e` | אֶתְקַשֵּׁר אֵלַיִךְ | etkashér eláyich | part of: I'll call you |  |
+| `070e1bfb76` | מָחָר אֶסַּע לְחֵיפָה | machár esá lecháifa | tomorrow I'll travel to Haifa |  |
+| `17094d1bb2` | לְחֵיפָה | lecháifa | part of: tomorrow I'll travel to Haifa |  |
+| `9de43ef4bc` | אֶסַּע לְחֵיפָה | esá lecháifa | part of: tomorrow I'll travel to Haifa |  |
+| `934b1f39be` | נִרְאֶה | nir'é | we'll see |  |
+| `fb8db7ba67` | נֹאכַל בְּיַחַד | nochál beyáchad | we'll eat together |  |
+| `ed2377c6e6` | בְּיַחַד | beyáchad | part of: we'll eat together |  |
+| `8764df6f4a` | בְּעוֹד שָׁבוּעַ | beód shavúa | in a week |  |
+| `601866bb14` | בַּשָּׁנָה הַבָּאָה | bashaná habaá | next year |  |
+| `25891874df` | מָה אַתְּ עוֹשָׂה מָחָר? | ma at osá machár? | conversation: What are you doing tomorrow? |  |
+| `bc3bb8478d` | מָחָר אֶסַּע לְחֵיפָה. | machár esá lecháifa. | conversation: Tomorrow I'll travel to Haifa. |  |
+| `3d7a938977` | וּבְיוֹם שִׁישִּׁי? | uveyóm shishí? | conversation: And on Friday? |  |
+| `3461480beb` | נִרְאֶה. אֲנִי אֶתְקַשֵּׁר אֵלַיִךְ. | nir'é. aní etkashér eláyich. | conversation: We'll see. I'll call you. |  |
+| `121511274e` | סַבָּבָּה. נֹאכַל בְּיַחַד? | sababá. nochál beyáchad? | conversation: Great. We'll eat together? |  |
+| `32f813e027` | בְּשִׂמְחָה. אֲנִי אֶהְיֶה שָׁם. | besimchá. aní ehyé sham. | conversation: Gladly. I'll be there. |  |
+
+## Unit 32 · Will you come?
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `b16fb65d6b` | תָּבוֹא? | tavó? | will you come? (to a man) |  |
+| `b877721065` | תָּבוֹאִי? | tavói? | will you come? (to a woman) |  |
+| `d2c2316b9b` | תִּהְיֶה שָׁם? | tihyé sham? | will you be there? (to a man) |  |
+| `460312ff92` | תִּהְיִי שָׁם? | tihyí sham? | will you be there? (to a woman) |  |
+| `66e4089bd2` | תֵּהָנֶה | tehané | you'll enjoy it (to a man) |  |
+| `62b7319b77` | תֵּהָנִי | tehaní | you'll enjoy it (to a woman) |  |
+| `3a3516d028` | בּוֹא אִיתָּנוּ | bo itánu | come with us (to a man) |  |
+| `e915d0429d` | אִיתָּנוּ | itánu | part of: come with us |  |
+| `a2be5d5bcb` | בּוֹאִי אִיתָּנוּ | bói itánu | come with us (to a woman) |  |
+| `e891edb48c` | יֵשׁ מְסִיבָּה בְּיוֹם שִׁישִּׁי | yesh mesibá beyóm shishí | there's a party on Friday |  |
+| `af5388fda1` | בְּיוֹם שִׁישִּׁי | beyóm shishí | part of: there's a party on Friday |  |
+| `58c60322cf` | גַּם הוּא יָבוֹא | gam hu yavó | he'll come too |  |
+| `201eb16dee` | גַּם הִיא תָּבוֹא | gam hi tavó | she'll come too |  |
+| `d360288ef0` | אֲנִי מְקַוֶּה | aní mekavé | I hope so |  |
+| `13126ba7cf` | סְלִיחָה, אֲנִי לֹא יָכוֹל | slichá, aní lo yachól | sorry, I can't |  |
+| `72cb130447` | בַּפַּעַם הַבָּאָה | bapáam habaá | next time |  |
+| `998452818f` | יֵשׁ מְסִיבָּה בְּיוֹם שִׁישִּׁי. תָּבוֹאִי? | yesh mesibá beyóm shishí. tavói? | conversation: There's a party on Friday. Will you come? |  |
+| `7759a0b6fb` | אֲנִי מְקַוֶּה. מִי עוֹד יָבוֹא? | aní mekavé. mi od yavó? | conversation: I hope so. Who else will come? |  |
+| `156e252dcc` | הָאָח שֶׁלִּי, וְגַם הִיא תָּבוֹא. | haách shelí, vegám hi tavó. | conversation: My brother, and she will come too. |  |
+| `f46eec022e` | סְלִיחָה, אֲנִי לֹא יָכוֹל בְּיוֹם שִׁישִּׁי. | slichá, aní lo yachól beyóm shishí. | conversation: Sorry, I can't on Friday. |  |
+| `e24ae73d63` | חֲבָל. אָז בַּפַּעַם הַבָּאָה. | chavál. az bapáam habaá. | conversation: Too bad. Then next time. |  |
+| `6ef6d5da5d` | בָּטַח! תֵּהָנִי! | batách! tehaní! | conversation: Sure! Enjoy! |  |
+
+## Unit 33 · Want to, need to, can
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `bfa54f19d3` | אֲנִי רוֹצֶה לֶאֱכוֹל | aní rotzé leechól | I want to eat |  |
+| `eede5dac64` | אֲנִי צָרִיךְ לָלֶכֶת | aní tzarích laléchet | I need to go |  |
+| `9edbbd7b3c` | אֲנִי יָכוֹל לָבוֹא | aní yachól lavó | I can come |  |
+| `35b101327a` | אֲנִי רוֹצֶה לִישׁוֹן | aní rotzé lishón | I want to sleep |  |
+| `3c8e6087ab` | אַתָּה רוֹצֶה לִשְׁתּוֹת מַשֶּׁהוּ? | atá rotzé lishtót máshehu? | do you want to drink something? (to a man) |  |
+| `a63e8fdff6` | לִשְׁתּוֹת מַשֶּׁהוּ? | lishtót máshehu? | part of: do you want to drink something? |  |
+| `dfe14de076` | אַתְּ רוֹצָה לִשְׁתּוֹת מַשֶּׁהוּ? | at rotzá lishtót máshehu? | do you want to drink something? (to a woman) |  |
+| `2e9f988ee4` | אֲנִי צָרִיךְ לִקְנוֹת כַּרְטִיס | aní tzarích liknót kartís | I need to buy a ticket |  |
+| `a4abcb77b5` | לִקְנוֹת כַּרְטִיס | liknót kartís | part of: I need to buy a ticket |  |
+| `961c372fba` | אֲנִי רוֹצֶה לִרְאוֹת אֶת הָעִיר הָעַתִּיקָה | aní rotzé lirót et haír haatiká | I want to see the Old City |  |
+| `aba971b803` | אֶת הָעִיר הָעַתִּיקָה | et haír haatiká | part of: I want to see the Old City |  |
+| `bab5eae8c0` | אַתָּה יָכוֹל לְדַבֵּר יוֹתֵר לְאַט? | atá yachól ledabér yotér leát? | can you speak more slowly? (to a man) |  |
+| `f0a1dd9658` | לְדַבֵּר יוֹתֵר לְאַט? | ledabér yotér leát? | part of: can you speak more slowly? |  |
+| `e3cc91a0ac` | אַתְּ יְכוֹלָה לְדַבֵּר יוֹתֵר לְאַט? | at yecholá ledabér yotér leát? | can you speak more slowly? (to a woman) |  |
+| `62a7b82315` | אֲנִי רוֹצֶה לִלְמוֹד עִבְרִית | aní rotzé lilmód ivrít | I want to learn Hebrew |  |
+| `a8ff97449a` | אָסוּר לְעַשֵּׁן פֹּה | asúr leashén po | you're not allowed to smoke here |  |
+| `682e040b8b` | מָה אַתְּ רוֹצָה לַעֲשׂוֹת הַיּוֹם? | ma at rotzá laasót hayóm? | conversation: What do you want to do today? |  |
+| `708a120fcf` | אֲנִי רוֹצֶה לִרְאוֹת אֶת הָעִיר הָעַתִּיקָה. | aní rotzé lirót et haír haatiká. | conversation: I want to see the Old City. |  |
+| `ba62f641e3` | יַאלְלָה. אַתְּ צְרִיכָה לֶאֱכוֹל קוֹדֶם? | yálla. at tzrichá leechól kódem? | conversation: Let's go. Do you need to eat first? |  |
+| `95f1e90a02` | לֹא, אֲבָל אֲנִי רוֹצֶה לִשְׁתּוֹת מַשֶּׁהוּ. | lo, avál aní rotzé lishtót máshehu. | conversation: No, but I want to drink something. |  |
+| `30f355f9af` | אֶפְשָׁר לִקְנוֹת קָפֶה בַּדֶּרֶךְ. | efshár liknót kafé badérech. | conversation: We can buy coffee on the way. |  |
+
+## Unit 34 · My day
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `4ef0c5a2af` | אֲנִי מִתְעוֹרֵר בְּשֶׁבַע | aní mit'orér beshéva | I wake up at seven |  |
+| `4a05dc36cd` | אֲנִי מִתְקַלֵּחַ | aní mitkaléach | I take a shower |  |
+| `4965f5b4af` | אֲנִי מִתְלַבֵּשׁ | aní mitlabésh | I get dressed |  |
+| `baaaa3670e` | אֲנִי אוֹכֵל אֲרוּחַת בֹּקֶר | aní ochél aruchát bóker | I eat breakfast |  |
+| `9afb6ba29d` | אֲרוּחַת בֹּקֶר | aruchát bóker | part of: I eat breakfast |  |
+| `7ee248575c` | אֲנִי הוֹלֵךְ לָעֲבוֹדָה | aní holéch laavodá | I go to work |  |
+| `1be36ca95d` | לָעֲבוֹדָה | laavodá | part of: I go to work |  |
+| `c6cc4f59e2` | אֲנִי מַתְחִיל בְּתֵשַׁע | aní matchíl betésha | I start at nine |  |
+| `09b41ef728` | אֲנִי חוֹזֵר הַבַּיְתָה בָּעֶרֶב | aní chozér habáita baérev | I come home in the evening |  |
+| `96bad59f80` | הַבַּיְתָה בָּעֶרֶב | habáita baérev | part of: I come home in the evening |  |
+| `ebebd42caa` | אֲנִי מְבַשֵּׁל אֲרוּחַת עֶרֶב | aní mevashél aruchát érev | I cook dinner |  |
+| `0c37e3921f` | אֲנִי הוֹלֵךְ לִישׁוֹן בְּאַחַת עֶשְׂרֵה | aní holéch lishón beachát esré | I go to sleep at eleven |  |
+| `43a16e0916` | בְּאַחַת עֶשְׂרֵה | beachát esré | part of: I go to sleep at eleven |  |
+| `d435b67c3a` | בְּדֶרֶךְ כְּלָל | bedérech klal | usually |  |
+| `c5a0e921be` | מָתַי אַתְּ מִתְעוֹרֶרֶת? | matáy at mit'oréret? | conversation: When do you wake up? |  |
+| `a109fe3efe` | בְּדֶרֶךְ כְּלָל בְּשֶׁבַע. | bedérech klal beshéva. | conversation: Usually at seven. |  |
+| `b6e8dc5e0a` | אֲנִי מִתְקַלֵּחַ, מִתְלַבֵּשׁ, וְהוֹלֵךְ לָעֲבוֹדָה. | aní mitkaléach, mitlabésh, veholéch laavodá. | conversation: I shower, get dressed, and go to work. |  |
+| `4a0dbd6bbd` | וּמָתַי אַתְּ חוֹזֶרֶת הַבַּיְתָה? | umatáy at chozéret habáita? | conversation: And when do you come home? |  |
+| `02b9d82343` | בָּעֶרֶב. אָז אֲנִי מְבַשֵּׁל אֲרוּחַת עֶרֶב. | baérev. az aní mevashél aruchát érev. | conversation: In the evening. Then I cook dinner. |  |
+| `ae77cc64e5` | יוֹם עָמוּס! | yom amús! | conversation: A busy day! |  |
+
+## Unit 35 · Verbs that sound alike
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `37f254be75` | אֲנִי כּוֹתֵב | aní kotév | I'm writing |  |
+| `ad06ec8e6f` | אֲנִי יוֹשֵׁב | aní yoshév | I'm sitting |  |
+| `aff0ed04ff` | אֲנִי מְחַפֵּשׂ אֶת הַתַּחֲנָה | aní mechapés et hatachaná | I'm looking for the bus station |  |
+| `ceb310cf94` | אֶת הַתַּחֲנָה | et hatachaná | part of: I'm looking for the bus station |  |
+| `5a8d0d1c89` | הִיא מְלַמֶּדֶת אַנְגְּלִית | hi melamédet anglít | she teaches English |  |
+| `9e75c72cb8` | אֲנִי מַגִּיעַ בְּחָמֵשׁ | aní magía bechámesh | I'm arriving at five |  |
+| `c3bda46167` | אֲנִי מַזְמִין אוֹתְךָ | aní mazmín otchá | I invite you (to a man) |  |
+| `ff7f39c54f` | אֲנִי מַזְמִין אוֹתָךְ | aní mazmín otách | I invite you (to a woman) |  |
+| `dfdcfc8bca` | עַכְשָׁיו אֲנִי מֵבִין | achsháv aní mevín | now I understand |  |
+| `7ab7a91f96` | הַחֲנוּת נִסְגֶּרֶת בִּשְׁמוֹנֶה | hachanút nisgéret bishmóne | the shop closes at eight |  |
+| `c0cc7d7998` | נִסְגֶּרֶת בִּשְׁמוֹנֶה | nisgéret bishmóne | part of: the shop closes at eight |  |
+| `efa00f980b` | הֵם מִתְחַתְּנִים | hem mitchatním | they're getting married |  |
+| `be8ba57c91` | הַלּוֹ? אֲנִי יוֹשֵׁב בְּבֵית קָפֶה. | haló? aní yoshév bevéit kafé. | conversation: Hello? I'm sitting in a café. |  |
+| `b4c7388133` | אֲנִי מְחַפֵּשׂ אֶת הַתַּחֲנָה. | aní mechapés et hatachaná. | conversation: I'm looking for the station. |  |
+| `c9e9cc500e` | הִיא קְרוֹבָה. אַתְּ מַגִּיעָה? | hi krová. at magiá? | conversation: It's close. Are you coming? |  |
+| `c3a269574a` | כֵּן, אֲנִי מַגִּיעַ בְּחָמֵשׁ. | ken, aní magía bechámesh. | conversation: Yes, I'm arriving at five. |  |
+| `b7e5ee1326` | מְעוּלֶה. אֲנִי מַזְמִין אוֹתָךְ. | meulé. aní mazmín otách. | conversation: Excellent. It's on me. |  |
+| `cfd602c63e` | תּוֹדָה! עַכְשָׁיו אֲנִי מֵבִין אֵיפֹה זֶה. | todá! achsháv aní mevín éifo ze. | conversation: Thanks! Now I understand where it is. |  |
+
+## Unit 36 · But, because, if
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `80778406b1` | כִּי אֲנִי עָיֵף | ki aní ayéf | because I'm tired |  |
+| `7130b7d3d8` | לָמָּה? כִּי מְאוּחָר | láma? ki meuchár | why? because it's late |  |
+| `a23e250a76` | אִם יֵשׁ לִי זְמַן | im yesh li zman | if I have time |  |
+| `a734d2ade4` | אִם אַתָּה רוֹצֶה | im atá rotzé | if you want (to a man) |  |
+| `479473334f` | אִם אַתְּ רוֹצָה | im at rotzá | if you want (to a woman) |  |
+| `0efa7e74f4` | גַּם אֲנִי | gam aní | me too |  |
+| `f815762c55` | אָז אֲנִי הוֹלֵךְ הַבַּיְתָה | az aní holéch habáita | so I'm going home |  |
+| `7f6249eda2` | הַבַּיְתָה | habáita | part of: so I'm going home |  |
+| `36a5c4d126` | אֲנִי רוֹצֶה, אֲבָל אֲנִי לֹא יָכוֹל | aní rotzé, avál aní lo yachól | I want to, but I can't |  |
+| `bcca563d24` | אֲבָל אֲנִי לֹא יָכוֹל | avál aní lo yachól | part of: I want to, but I can't |  |
+| `66c5e69d46` | כְּשֶׁאַגִּיעַ, אֶתְקַשֵּׁר | kshe-agía, etkashér | when I arrive, I'll call |  |
+| `eef9139298` | קָפֶה אוֹ תֵּה? | kafé o te? | coffee or tea? |  |
+| `f9afbeb8f0` | אֲנִי חוֹשֵׁב שֶׁאַתָּה צוֹדֵק | aní choshév sheatá tzodék | I think that you're right (to a man) |  |
+| `6f6e7b0f11` | אֲנִי חוֹשֵׁב שֶׁאַתְּ צוֹדֶקֶת | aní choshév sheat tzodéket | I think that you're right (to a woman) |  |
+| `74c066f2a0` | אַתְּ רוֹצָה לָצֵאת הָעֶרֶב? | at rotzá latzét haérev? | conversation: Do you want to go out tonight? |  |
+| `c80c0f7030` | אֲנִי רוֹצֶה, אֲבָל אֲנִי לֹא יָכוֹל. | aní rotzé, avál aní lo yachól. | conversation: I want to, but I can't. |  |
+| `fe3ac6779e` | כִּי אֲנִי עָיֵף, וּמָחָר אֲנִי עוֹבֵד. | ki aní ayéf, umachár aní ovéd. | conversation: Because I'm tired, and tomorrow I'm working. |  |
+| `249ec048c4` | אִם יֵשׁ לָךְ זְמַן בְּשַׁבָּת, נֵלֵךְ לַיָּם. | im yesh lach zman beshabát, neléch layám. | conversation: If you have time on Shabbat, we'll go to the beach. |  |
+| `6fd2f3579d` | אֲנִי חוֹשֵׁב שֶׁאַתְּ צוֹדֶקֶת. נִרְאֶה! | aní choshév sheat tzodéket. nir'é! | conversation: I think you're right. We'll see! |  |
+
+## Unit 37 · Already, never, always
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `70699f9900` | כְּבָר אָכַלְתִּי | kvar achálti | I already ate |  |
+| `0f20738534` | עוֹד לֹא | od lo | not yet |  |
+| `77a3f33a81` | אַף פַּעַם לֹא הָיִיתִי פֹּה | af páam lo hayíti po | I've never been here |  |
+| `04d52e3590` | לֹא הָיִיתִי פֹּה | lo hayíti po | part of: I've never been here |  |
+| `84ccb8a0d6` | הָיִיתָ פַּעַם בְּאֵילַת? | hayíta páam beeilát? | have you ever been to Eilat? (to a man) |  |
+| `1fb1bc081e` | פַּעַם בְּאֵילַת? | páam beeilát? | part of: have you ever been to Eilat? |  |
+| `62482d8476` | הָיִית פַּעַם בְּאֵילַת? | hayít páam beeilát? | have you ever been to Eilat? (to a woman) |  |
+| `0dee37d5e4` | תָּמִיד | tamíd | always |  |
+| `8accad6198` | לִפְעָמִים | lif'amím | sometimes |  |
+| `c54eb8edc5` | אֲנִי עוֹד פֹּה | aní od po | I'm still here |  |
+| `6503c3b3e8` | אֲנִי כְּבָר יוֹדֵעַ | aní kvar yodéa | I already know |  |
+| `decec581d7` | אַף פַּעַם | af páam | never |  |
+| `b79a927138` | עוֹד לֹא. אַף פַּעַם לֹא הָיִיתִי שָׁם. | od lo. af páam lo hayíti sham. | conversation: Not yet. I've never been there. |  |
+| `a91e90cd6c` | וּבְחֵיפָה? | uvecháifa? | conversation: And Haifa? |  |
+| `75f72709b8` | כֵּן, כְּבָר הָיִיתִי בְּחֵיפָה. | ken, kvar hayíti becháifa. | conversation: Yes, I've already been to Haifa. |  |
+| `1bf06bceab` | אֲנִי תָּמִיד נוֹסֵעַ לְאֵילַת בַּחֹרֶף. | aní tamíd noséa leeilát bachóref. | conversation: I always go to Eilat in the winter. |  |
+| `59d65fafe7` | אוּלַי בַּפַּעַם הַבָּאָה! | uláy bapáam habaá! | conversation: Maybe next time! |  |
+
+## Unit 38 · Telling a story
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `2910da0dc3` | קוֹדֶם | kódem | first |  |
+| `dfcb4de0d3` | וְאַחַר כָּךְ | veachár kach | and afterwards |  |
+| `8cef3d7b2e` | פִּתְאוֹם | pitóm | suddenly |  |
+| `251586e676` | בַּסּוֹף | basóf | in the end |  |
+| `03d34c67b7` | פָּגַשְׁתִּי חָבֵר | pagáshti chavér | I met a friend |  |
+| `e9a671b392` | יָשַׁבְנוּ בְּבֵית קָפֶה | yashávnu bevéit kafé | we sat in a café |  |
+| `c3e88c6942` | בְּבֵית קָפֶה | bevéit kafé | part of: we sat in a café |  |
+| `78a97fa114` | הִתְחִיל לָרֶדֶת גֶּשֶׁם | hitchíl larédet géshem | it started to rain |  |
+| `60609f5746` | לָרֶדֶת גֶּשֶׁם | larédet géshem | part of: it started to rain |  |
+| `07078a278e` | פִּסְפַסְתִּי אֶת הָאוֹטוֹבּוּס | pisfásti et haótobus | I missed the bus |  |
+| `40bf1270d2` | אֶת הָאוֹטוֹבּוּס | et haótobus | part of: I missed the bus |  |
+| `db707075e2` | אָז לָקַחְתִּי מוֹנִית | az lakáchti monít | so I took a taxi |  |
+| `eac2e385e5` | לָקַחְתִּי מוֹנִית | lakáchti monít | part of: so I took a taxi |  |
+| `cbdb19ca97` | וּמָה קָרָה אָז? | umá kará az? | and what happened then? |  |
+| `cf41ef2d52` | לָמָּה אִחַרְתְּ? | láma ichárt? | conversation: Why were you late? |  |
+| `cd4c66bca0` | קוֹדֶם פָּגַשְׁתִּי חָבֵר. | kódem pagáshti chavér. | conversation: First I met a friend. |  |
+| `da9aca36a6` | יָשַׁבְנוּ בְּבֵית קָפֶה, וּפִתְאוֹם הִתְחִיל לָרֶדֶת גֶּשֶׁם. | yashávnu bevéit kafé, ufitóm hitchíl larédet géshem. | conversation: We sat in a café, and suddenly it started to rain. |  |
+| `c02679dd7e` | פִּסְפַסְתִּי אֶת הָאוֹטוֹבּוּס, אָז לָקַחְתִּי מוֹנִית. | pisfásti et haótobus, az lakáchti monít. | conversation: I missed the bus, so I took a taxi. |  |
+| `af891fed81` | וּבַסּוֹף? | uvasóf? | conversation: And in the end? |  |
+| `cb09490b3b` | בַּסּוֹף הִגַּעְתִּי! זֶה הַכֹּל. | basóf higáti! ze hakól. | conversation: In the end, I made it! That's all. |  |
+
 ## The alphabet
 
 | File name | Hebrew | Romanization | Meaning | Recorded |
@@ -797,7 +1045,6 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `9b801d379f` | כַף סוֹפִית | chaf sofít | name of ך (letter) |  |
 | `ccb78da8d0` | אֵיךְ | éich | example for ך: how |  |
 | `4e27de9520` | לָמֶד | lámed | name of ל (letter) |  |
-| `2cf36f2c1b` | לֶחֶם | léchem | example for ל: bread |  |
 | `69c9eb7730` | מֵם | mem | name of מ (letter) |  |
 | `e74728ff4f` | מֵם סוֹפִית | mem sofít | name of ם (letter) |  |
 | `c406fcc7f8` | נוּן | nun | name of נ (letter) |  |

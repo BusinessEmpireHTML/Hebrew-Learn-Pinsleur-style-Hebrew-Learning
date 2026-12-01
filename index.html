@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Learn Hebrew by Ear</title>
   <meta name="description" content="Free audio-first modern Hebrew course: listen, recall out loud, and review with spaced repetition. No reading required.">
-  <link rel="stylesheet" href="app/style.css?v=5">
+  <link rel="stylesheet" href="app/style.css?v=6">
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#1f4fa3">
   <link rel="icon" type="image/png" href="app/icons/icon-192.png">
@@ -72,6 +72,14 @@
           <button id="startNew">New words only</button>
         </div>
         <p id="estimate" class="muted small center"></p>
+        <!-- Today: what to do next, in order, so the app never asks "where do I start?" -->
+        <div id="today" class="card today">
+          <div class="today-head">
+            <h2 class="card-title">Today</h2>
+            <button id="openGuide" class="link" type="button">How to use this app</button>
+          </div>
+          <ol id="todaySteps" class="today-steps"></ol>
+        </div>
         <button id="statusChip" class="chip" type="button"></button>
         <p id="voiceInfo" class="muted small"></p>
         <p id="offlineNudge" class="muted small center" hidden><span id="offlineNudgeText"></span> <button id="offlineNudgeBtn" class="link">Download for offline</button></p>
@@ -329,6 +337,11 @@
       </div>
       <div class="pane" data-pane="help" role="tabpanel" hidden>
         <div class="card">
+          <h2 class="card-title">How to use this app</h2>
+          <p class="small">Every day press <b>Start</b> on Words (about 15 minutes). After each unit, do its <b>Talk</b> lesson. From week two add five minutes of <b>Letters</b>. Use <b>Listen</b> when you have spare minutes. The <b>Today</b> card on Words always says what's next.</p>
+          <button id="openGuide2" type="button">Show the short guide</button>
+        </div>
+        <div class="card">
           <h2 class="card-title">How it works</h2>
           <p class="small"><b>Words</b> is audio flashcards with spaced repetition. Every phrase has two cards: <i>What does this mean?</i> trains your ear, <i>How do you say…?</i> trains your mouth. Each card comes back just before you'd forget it. Rate it Again, Good or Easy; <b>Auto</b> hides the buttons, marks everything OK and keeps going. <b>I know this</b> skips a phrase for a week. <b>Learn</b> next to a unit in the list starts that unit now (and the daily Start carries on with it); <b>Replay</b> runs a finished unit again as practice, without changing when its words come back.</p>
           <p class="small"><b>Him or her?</b> Hebrew words change with who is speaking and who is listening. The course teaches your own forms (I speak as, in Settings) and the forms for the person you're talking to (I'm talking to). When a phrase depends on the listener, the question says so: <i>how are you? (to a woman)</i>.</p>
@@ -435,24 +448,42 @@
     <button data-tab="letters"><span aria-hidden="true" lang="he" dir="rtl">א</span>Letters</button>
     <button data-tab="more"><span aria-hidden="true">⋯</span>More</button>
   </nav>
+  <!-- How to use: shown once after setup, and from Words (How to use this app) and More › Help -->
+  <div id="guide" class="sheet" hidden>
+    <div class="sheet-card guide-card" role="dialog" aria-modal="true" aria-labelledby="guideTitle">
+      <button id="guideClose" class="icon sheet-close" aria-label="Close">✕</button>
+      <p class="eyebrow">How to use this app</p>
+      <h2 id="guideTitle">Fifteen minutes a day, out loud</h2>
+      <ol class="guide-steps">
+        <li><b>Every day: Words.</b> Press <b>Start</b>. You hear a phrase, say it out loud, then rate how it went. Each phrase comes back just before you'd forget it. About 15 minutes.</li>
+        <li><b>After each unit: Talk.</b> Once you've learned a unit's words, its Talk lesson puts them in a real conversation. 20 to 30 minutes, no buttons needed: good for a walk or a drive.</li>
+        <li><b>From week two: Letters.</b> Five minutes a day to learn to read the Hebrew alphabet. Optional, but it makes everything easier.</li>
+        <li><b>When you have spare minutes: Listen.</b> Quick practice the app marks for you.</li>
+      </ol>
+      <p class="small">That's all you need. Roots, Progress and Settings are there when you're curious. The <b>Today</b> card on Words always says what to do next.</p>
+      <p class="small muted">Say everything out loud, even when you're not sure. Mistakes are how it sticks.</p>
+      <button id="guideDone" class="primary wide-btn">Got it</button>
+    </div>
+  </div>
+
   <!-- Word card: a tapped word's meaning and where it comes from (app/etymology.js) -->
   <div id="wordCard" class="word-card" role="dialog" aria-label="About this word" hidden>
     <button id="wordCardClose" class="icon wc-close" aria-label="Close">✕</button>
     <div id="wordCardBody"></div>
   </div>
 
-  <script src="app/lang.js?v=5"></script>
-  <script src="app/course.js?v=5"></script>
-  <script src="app/dialogues.js?v=5"></script>
-  <script src="app/songs.js?v=5"></script>
-  <script src="app/letters.js?v=5"></script>
-  <script src="app/audio-manifest.js?v=5"></script>
-  <script src="app/audio-timing.js?v=5"></script>
-  <script src="app/native-audio.js?v=5"></script>
-  <script src="app/etymology.js?v=5"></script>
-  <script src="app/lexicon.js?v=5"></script>
-  <script src="app/tones.js?v=5"></script>
-  <script src="app/drills.js?v=5"></script>
-  <script src="app/app.js?v=5"></script>
+  <script src="app/lang.js?v=6"></script>
+  <script src="app/course.js?v=6"></script>
+  <script src="app/dialogues.js?v=6"></script>
+  <script src="app/songs.js?v=6"></script>
+  <script src="app/letters.js?v=6"></script>
+  <script src="app/audio-manifest.js?v=6"></script>
+  <script src="app/audio-timing.js?v=6"></script>
+  <script src="app/native-audio.js?v=6"></script>
+  <script src="app/etymology.js?v=6"></script>
+  <script src="app/lexicon.js?v=6"></script>
+  <script src="app/tones.js?v=6"></script>
+  <script src="app/drills.js?v=6"></script>
+  <script src="app/app.js?v=6"></script>
 </body>
 </html>
