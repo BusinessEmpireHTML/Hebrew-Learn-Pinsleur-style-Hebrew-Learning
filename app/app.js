@@ -145,7 +145,8 @@
   function rawSpeak(text, lang, rate) {
     return new Promise(res => {
       if (!synth) return res();
-      const u = new SpeechSynthesisUtterance(text);
+      // Words the voices say wrongly are sent respelled (app/lang.js: say); the screen keeps the real spelling.
+      const u = new SpeechSynthesisUtterance(lang === 'th' && LANG.spoken ? LANG.spoken(text) : text);
       u.lang = lang === 'th' ? LANG.bcp47 : 'en-US';
       if (voices[lang]) u.voice = voices[lang];
       u.rate = rate;

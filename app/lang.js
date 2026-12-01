@@ -35,6 +35,24 @@
         return out;
       }).join('');
     },
+    // Words the computer voices say wrongly, and a spelling they say right, sent to the voice only (the
+    // screen keeps the real spelling). Both voices add a vowel after a final ךְ in these feminine forms,
+    // so shloméch came out as shlomécha; with these spellings they end in a plain ch. Found by
+    // measuring the recordings (does the word end in a vowel, or in the hiss of ch?). After changing
+    // this list: python tools/generate_audio.py --redo-say
+    say: {
+      'שְׁלוֹמֵךְ': 'שלומייך',
+      'לָךְ': 'לָח',
+      'אִתָּךְ': 'אִתָּח',
+      'אוֹתָךְ': 'אוֹתָח',
+      'שֶׁלָּךְ': 'שֶׁלָּח',
+      'אֵלַיִךְ': 'אלייך',
+      'עָלַיִךְ': 'עלייך',
+    },
+    // The text to send to a voice: every word in say replaced by its spelling for the voice.
+    spoken(text) {
+      return text.replace(/[\u0591-\u05F4\uFB1D-\uFB4F]+/g, w => api.say[w] || w);
+    },
     // Where synced progress is stored. Empty: sync is off. Deploy worker/ (see its README) and put its URL here.
     syncUrl: 'https://learn-hebrew-sync.businessempire767.workers.dev',
 

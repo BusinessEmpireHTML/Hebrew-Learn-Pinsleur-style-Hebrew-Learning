@@ -42,16 +42,33 @@ def syllables(word):
     return 1
 
 
-def word_timing(text, bounds):
+# Words the voices say wrongly get another spelling, for the voice only (app/lang.js: say).
+SAY = json.loads(subprocess.check_output(['node', '-e', "process.stdout.write(JSON.stringify(require(process.argv[1]).say || {}))", str(ROOT / 'app' / 'lang.js')], encoding='utf-8'))
+
+
+def spoken(text):
+    """The text as sent to the voice: each word in SAY replaced by its spelling for the voice."""
+    return re.sub(f'[{HEBREW}]+', lambda m: SAY.get(m.group(0), m.group(0)), text)
+
+
+def word_timing(text, bounds, said=None):
     """Flat list, 4 numbers per spoken word: start ms, end ms, where the word ends in
-    the text (character index, -1 if not found), and its number of syllables."""
+    the text (character index, -1 if not found), and its number of syllables.
+    said: the text as sent to the voice, if some words were respelled; the voice's words are
+    found in it, and each word end is moved to the same word's end in the real text."""
+    said = said or text
+    said_ends = [m.end() for m in re.finditer(f'[{HEBREW}]+', said)]
+    text_ends = [m.end() for m in re.finditer(f'[{HEBREW}]+', text)]
     out, cursor = [], 0
     for b in bounds:
         word = b['text']
-        at = text.find(word, cursor)
+        at = said.find(word, cursor)
         end = -1
         if at >= 0:
             end = cursor = at + len(word)
+            if said is not text:
+                k = said_ends.index(end) if end in said_ends else -1
+                end = text_ends[k] if 0 <= k < len(text_ends) and len(said_ends) == len(text_ends) else -1
         start = round(b['offset'] / 10000)  # edge-tts times are in 100 ns ticks
         out += [start, start + round(b['duration'] / 10000), end, syllables(word)]
     return out
@@ -105,7 +122,8 @@ async def generate(sem, voice, folder, text, failures, timing):
                 # is synthesized again only to read them (same voice, text and rate, so they match).
                 audio, bounds = bytearray(), []
                 # A few single words come back silent from one voice; a full stop after them fixes it.
-                say = text + '.' if attempt >= 2 else text
+                said = spoken(text)
+                say = said + '.' if attempt >= 2 else said
                 async for chunk in edge_tts.Communicate(say, voice, rate=RATE, boundary='WordBoundary', proxy=PROXY).stream():
                     if chunk['type'] == 'audio':
                         audio += chunk['data']
@@ -113,7 +131,7 @@ async def generate(sem, voice, folder, text, failures, timing):
                         bounds.append(chunk)
                 if not have_audio:
                     out.write_bytes(bytes(audio))
-                slot[tag] = word_timing(text, bounds)
+                slot[tag] = word_timing(text, bounds, said)
                 print(f'{folder:6} {"timing " if have_audio else ""}{text}')
                 PROGRESS['n'] += 1
                 if PROGRESS['n'] % 200 == 0:  # save as it goes, so a stopped run loses little
@@ -127,6 +145,16 @@ async def generate(sem, voice, folder, text, failures, timing):
 
 async def main():
     texts = json.loads(subprocess.check_output(['node', str(ROOT / 'tools' / 'list-texts.js')], encoding='utf-8'))
+    if '--redo-say' in sys.argv:
+        # Record again everything with a respelled word (after app/lang.js: say changed).
+        redo = [t for t in texts if spoken(t) != t] + [w for w in SAY]
+        old = load_timing()
+        for t in redo:
+            for f in VOICES:
+                (ROOT / 'audio' / f / f'{key(t)}.mp3').unlink(missing_ok=True)
+            old.pop(key(t), None)
+        save_timing(old, texts + list(SAY))
+        print(f'recording {len(redo)} texts again')
     PROGRESS['texts'] = texts
     sem = asyncio.Semaphore(10)
     failures = []

@@ -29,6 +29,15 @@ Also worth a look:
 - **Roots** in [app/etymology.js](../app/etymology.js): is each word really from that root?
 - **A2 (Units 29 to 38)** in [app/course.js](../app/course.js): past and future forms, and the verb patterns (בִּנְיָנִים) taught by ear.
 
+## Spellings for the voice
+
+The computer voices added a vowel after a final ךְ in some "to a woman" forms (shloméch came out as
+shlomécha). For these seven words the app sends the voice another spelling, and the screen keeps the
+correct one: שְׁלוֹמֵךְ → שלומייך, לָךְ → לָח, אִתָּךְ → אִתָּח, אוֹתָךְ → אוֹתָח, שֶׁלָּךְ → שֶׁלָּח,
+אֵלַיִךְ → אלייך, עָלַיִךְ → עלייך (the list is `say` in [app/lang.js](../app/lang.js)). Please listen to
+phrases with these words: do they sound right now? If you hear another word the voice says wrongly,
+tell us. A native recording of a phrase replaces the computer voice altogether.
+
 ## Please check these first
 
 These are the phrases the author is least sure of:
