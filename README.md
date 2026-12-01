@@ -157,24 +157,15 @@ It trims the silence, evens out the volume and converts each file (needs ffmpeg)
 
 ## Publishing
 
-The app is plain static files: there is nothing to build. Any static host works.
+The app is plain static files: there is nothing to build. It is published with **GitHub Pages**
+(repository **Settings › Pages**, source **Deploy from a branch**, branch `main`, folder `/ (root)`),
+so every push to `main` goes live. Any other static host works too.
 
-**Netlify** (settings are in [netlify.toml](netlify.toml)):
+Personal links (`<site>/dana`) work through the 404 page, which turns them into the app opened as that learner.
 
-- *From GitHub:* in Netlify, **Add new site › Import an existing project**, pick this repository, and
-  deploy. Leave the build command empty and the publish directory as it is. Every push to `main`
-  then redeploys by itself.
-- *Without GitHub:* drag this folder onto [app.netlify.com/drop](https://app.netlify.com/drop).
-
-**GitHub Pages:** repository **Settings › Pages**, source **Deploy from a branch**, branch `main`,
-folder `/ (root)`. On a free GitHub plan the repository must be public.
-
-Personal links (`<site>/dana`) work on both: the 404 page turns them into the app opened as that learner.
-
-Sync between devices is off: to turn it on, deploy `worker/` to Cloudflare (`npx wrangler deploy` in that
-folder, after setting your site's address in `ALLOWED_ORIGINS` in `wrangler.toml`) and put its URL in
-`syncUrl` in `app/lang.js`. Until then progress is saved in the browser, and *More › Offline & sync* has
-a backup file.
+Sync between devices runs on a small Cloudflare Worker (`worker/`). Its address goes in `syncUrl` in
+`app/lang.js`, and the site's address in `ALLOWED_ORIGINS` in `worker/wrangler.toml`. Without it, progress
+is saved in the browser, and *More › Offline & sync* has a backup file.
 
 ## License
 
