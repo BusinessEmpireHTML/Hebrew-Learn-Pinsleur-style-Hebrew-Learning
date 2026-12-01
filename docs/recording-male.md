@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 76 recorded so far.
+For a man: these are the forms a man says. 0 of 621 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -91,3 +91,678 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `f2e929c3d2` | אֲנִי מְדַבֵּר קְצָת עִבְרִית. | aní medabér ktzat ivrít. | conversation: I speak a little Hebrew. |  |
 | `38effbbb93` | אֵין בְּעָיָה. בְּסֵדֶר. | ein beayá. beséder. | conversation: No problem. It's fine. |  |
 | `27805a6368` | תּוֹדָה! | todá! | conversation: Thanks! |  |
+
+## Unit 3 · Numbers
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `fbde9b7fd1` | אַחַת | achát | one |  |
+| `a50db6f4ab` | שְׁתַּיִם | shtáyim | two |  |
+| `f8d0b34b04` | שָׁלוֹשׁ | shalósh | three |  |
+| `d01a6a7c2c` | אַרְבַּע | árba | four |  |
+| `d0b3a94ed7` | חָמֵשׁ | chámesh | five |  |
+| `36d60d09fd` | שֵׁשׁ | shesh | six |  |
+| `1ff1d61bcc` | שֶׁבַע | shéva | seven |  |
+| `664e05fea9` | שְׁמוֹנֶה | shmóne | eight |  |
+| `3666d54d3a` | תֵּשַׁע | tésha | nine |  |
+| `ae0f71a53e` | עֶשֶׂר | éser | ten |  |
+| `3bf7ebe1cd` | אֶפֶס | éfes | zero |  |
+| `cd13e85889` | אֶפֶס חָמֵשׁ |  | example in the note for: zero |  |
+| `2fd885fee6` | כַּמָּה? | kamá? | how many? or how much? |  |
+| `ac2368c0f6` | מָה מִסְפַּר הַטֶּלֶפוֹן שֶׁלְּךָ? | ma mispár hatélefon shelchá? | what's your phone number? (to a man) |  |
+| `fefc73b46b` | הַטֶּלֶפוֹן שֶׁלְּךָ | hatélefon shelchá | part of: what's your phone number? |  |
+| `6d05fd3913` | מָה מִסְפַּר הַטֶּלֶפוֹן שֶׁלָּךְ? | ma mispár hatélefon shelách? | what's your phone number? (to a woman) |  |
+| `4b1137d819` | הַטֶּלֶפוֹן שֶׁלָּךְ | hatélefon shelách | part of: what's your phone number? |  |
+| `511c028fdb` | יוֹתֵר לְאַט, בְּבַקָּשָׁה | yotér leát, bevakashá | more slowly, please |  |
+| `72cc2ae6b6` | אֶפֶס חָמֵשׁ שְׁתַּיִם… | éfes chámesh shtáyim… | conversation: Zero five two… |  |
+| `c5de916c07` | שָׁלוֹשׁ אַרְבַּע שֵׁשׁ… | shalósh árba shesh… | conversation: Three four six… |  |
+| `12391d4edc` | יוֹתֵר לְאַט, בְּבַקָּשָׁה. | yotér leát, bevakashá. | conversation: More slowly, please. |  |
+| `f2e4c9d370` | שֶׁבַע, שְׁמוֹנֶה, תֵּשַׁע, אֶפֶס. | shéva, shmóne, tésha, éfes. | conversation: Seven, eight, nine, zero. |  |
+| `687cac84c8` | תּוֹדָה! כָּל הַכָּבוֹד. | todá! kol hakavód. | conversation: Thanks! Well done. |  |
+
+## Unit 4 · Money and shekels
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `5f54bba14d` | כַּמָּה זֶה עוֹלֶה? | kamá ze olé? | how much does it cost? |  |
+| `9b04bd7b8a` | זֶה עוֹלֶה? | ze olé? | part of: how much does it cost? |  |
+| `05e8eeec81` | שֶׁקֶל | shékel | shekel, the Israeli money |  |
+| `e782d74ffb` | עֶשְׂרִים שֶׁקֶל |  | example in the note for: shekel, the Israeli money |  |
+| `df812b4df1` | שְׁלוֹשִׁים | shloshím | thirty |  |
+| `588c479e0c` | אַרְבָּעִים | arbaím | forty |  |
+| `3c34ac4ae0` | חֲמִשִּׁים | chamishím | fifty |  |
+| `755426dd06` | מֵאָה שֶׁקֶל | meá shékel | a hundred shekels |  |
+| `7858f98d15` | זֶה יָקָר | ze yakár | it's expensive |  |
+| `812a2679c2` | זֶה זוֹל | ze zol | it's cheap |  |
+| `3c3dc6694f` | יָקָר מִדַּי | yakár midáy | too expensive |  |
+| `7a4de71533` | מִדַּי | midáy | part of: too expensive |  |
+| `759f30ceda` | אַתָּה יָכוֹל לְהוֹרִיד קְצָת? | atá yachól lehoríd ktzat? | can you bring the price down a bit? (to a man) |  |
+| `f00d0186b6` | לְהוֹרִיד קְצָת? | lehoríd ktzat? | part of: can you bring the price down a bit? |  |
+| `0e14ee1541` | אַתְּ יְכוֹלָה לְהוֹרִיד קְצָת? | at yecholá lehoríd ktzat? | can you bring the price down a bit? (to a woman) |  |
+| `11751df9dc` | אֶפְשָׁר לְשַׁלֵּם בְּכַרְטִיס? | efshár leshalém bechartís? | can I pay by card? |  |
+| `5db1cef5ca` | בְּכַרְטִיס? | bechartís? | part of: can I pay by card? |  |
+| `f450895b9c` | לְשַׁלֵּם בְּכַרְטִיס? | leshalém bechartís? | part of: can I pay by card? |  |
+| `131f43f5e4` | בִּמְזוּמָן | bimzumán | in cash |  |
+| `4fe38c41ca` | אֶפְשָׁר קַבָּלָה? | efshár kabalá? | may I have a receipt? |  |
+| `d115f08d3e` | סְלִיחָה, כַּמָּה זֶה עוֹלֶה? | slichá, kamá ze olé? | conversation: Excuse me, how much does it cost? |  |
+| `9432112319` | מֵאָה שֶׁקֶל. | meá shékel. | conversation: A hundred shekels. |  |
+| `2b9cd88568` | מֵאָה? זֶה יָקָר מִדַּי! | meá? ze yakár midáy! | conversation: A hundred? That is too expensive! |  |
+| `8fe41b4b38` | בְּסֵדֶר, שִׁבְעִים שֶׁקֶל. | beséder, shivím shékel. | conversation: Okay, seventy shekels. |  |
+| `ecc5528948` | חֲמִשִּׁים. | chamishím. | conversation: Fifty. |  |
+| `f82d7e0d20` | שִׁשִּׁים, וְזֶהוּ. | shishím, vezéhu. | conversation: Sixty, and that's it. |  |
+| `70b8de341f` | בְּסֵדֶר. אֶפְשָׁר לְשַׁלֵּם בְּכַרְטִיס? | beséder. efshár leshalém bechartís? | conversation: Okay. Can I pay by card? |  |
+| `78793d5f43` | רַק בִּמְזוּמָן. | rak bimzumán. | conversation: Only in cash. |  |
+
+## Unit 5 · Want, have, can
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `4b51efa00d` | אֲנִי רוֹצֶה | aní rotzé | I want |  |
+| `5f9d3c5adc` | אֲנִי רוֹצֶה מַיִם | aní rotzé máyim | I want water |  |
+| `e6f241b1eb` | מַיִם | máyim | part of: I want water |  |
+| `f908f613db` | אֲנִי לֹא רוֹצֶה | aní lo rotzé | I don't want |  |
+| `3e092f9e99` | אַתָּה רוֹצֶה קָפֶה? | atá rotzé kafé? | do you want coffee? (to a man) |  |
+| `babc923c1d` | קָפֶה? | kafé? | part of: do you want coffee? |  |
+| `62b2e39333` | אַתְּ רוֹצָה קָפֶה? | at rotzá kafé? | do you want coffee? (to a woman) |  |
+| `5db3dc930d` | יֵשׁ לִי | yesh li | I have |  |
+| `0033e19ab4` | אֵין לִי | ein li | I don't have |  |
+| `31d21fceb7` | יֵשׁ לְךָ זְמַן? | yesh lechá zman? | do you have time? (to a man) |  |
+| `bebc5fd132` | זְמַן? | zman? | part of: do you have time? |  |
+| `5f3359ef58` | יֵשׁ לָךְ זְמַן? | yesh lach zman? | do you have time? (to a woman) |  |
+| `4c5b1789ca` | יֵשׁ פֹּה אִינְטֶרְנֶט? | yesh po ínternet? | is there internet here? |  |
+| `b99fd41af7` | אֲנִי יָכוֹל | aní yachól | I can |  |
+| `c0b7e39ca4` | אֶפְשָׁר? | efshár? | is it possible? may I? |  |
+| `537a8e8f41` | אֲנִי צָרִיךְ עֶזְרָה | aní tzarích ezrá | I need help |  |
+| `965914c3de` | עֶזְרָה | ezrá | part of: I need help |  |
+| `41a7608c3c` | לֹא, תּוֹדָה. אֲנִי רוֹצֶה מַיִם. | lo, todá. aní rotzé máyim. | conversation: No, thanks. I want water. |  |
+| `5132d73bc3` | בְּבַקָּשָׁה. | bevakashá. | conversation: Here you go. |  |
+| `ccfa10852c` | בָּטַח. יֵשׁ לָךְ זְמַן? | batách. yesh lach zman? | conversation: Sure. Do you have time? |  |
+| `f833bbd7d9` | כֵּן. אֲנִי צָרִיךְ עֶזְרָה. | ken. aní tzarích ezrá. | conversation: Yes. I need help. |  |
+| `b3f1e953ca` | אֵין בְּעָיָה. | ein beayá. | conversation: No problem. |  |
+
+## Unit 6 · Question words
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `0d964ea7da` | מִי? | mi? | who? |  |
+| `68cde303f3` | מָה זֶה? | ma ze? | what is this? |  |
+| `0c219c8b81` | מִי זֶה? | mi ze? | who is that? |  |
+| `5b05c63a8b` | אֵיפֹה? | éifo? | where? |  |
+| `2b3bfda043` | אֵיפֹה הַשֵּׁירוּתִים? | éifo hasherutím? | where is the toilet? |  |
+| `68f18a52ea` | מָתַי? | matáy? | when? |  |
+| `5e6f4dc3e2` | מָתַי זֶה נִפְתָּח? | matáy ze niftách? | when does it open? |  |
+| `dd310e53db` | זֶה נִפְתָּח? | ze niftách? | part of: when does it open? |  |
+| `23a26c9ac5` | לָמָּה? | láma? | why? |  |
+| `1e5c8b4c92` | לָמָּה לֹא? | láma lo? | why not? |  |
+| `dd12eaab88` | אֵיךְ? | éich? | how? |  |
+| `221cb0e77a` | אֵיזֶה? | éize? | which one? |  |
+| `e8f07f998c` | זֶה הָאָח שֶׁלִּי. | ze haách shelí. | conversation: That's my brother. |  |
+| `80db1ea865` | וּמָה זֶה? | umá ze? | conversation: And what is this? |  |
+| `18d86b7e1f` | זֶה פָלָאפֶל. אַתְּ רוֹצָה? | ze faláfel. at rotzá? | conversation: It's falafel. Do you want some? |  |
+| `ed1ebb8fd7` | לָמָּה לֹא? תּוֹדָה. | láma lo? todá. | conversation: Why not? Thanks. |  |
+| `29313aec68` | סְלִיחָה, אֵיפֹה הַשֵּׁירוּתִים? | slichá, éifo hasherutím? | conversation: Excuse me, where is the toilet? |  |
+| `930736742c` | שָׁם, יָמִינָה. | sham, yamína. | conversation: There, to the right. |  |
+
+## Unit 7 · At the café
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `0d47e46aad` | קָפֶה, בְּבַקָּשָׁה | kafé, bevakashá | a coffee, please |  |
+| `ba1c344960` | הָפוּךְ, בְּבַקָּשָׁה | hafúch, bevakashá | a latte, please |  |
+| `d6a69df0aa` | גָּדוֹל אוֹ קָטָן? | gadól o katán? | big or small? |  |
+| `ff7e238625` | קָטָן? | katán? | part of: big or small? |  |
+| `8dada517e2` | תֵּה עִם נַעְנַע | te im nána | tea with mint |  |
+| `3e055ed8a5` | נַעְנַע | nána | part of: tea with mint |  |
+| `85900b403f` | כּוֹס מַיִם | kos máyim | a glass of water |  |
+| `8277e5ef9f` | לָשֶׁבֶת אוֹ לָקַחַת? | lashévet o lakáchat? | to sit here or to take away? |  |
+| `515891f6ee` | לָקַחַת? | lakáchat? | part of: to sit here or to take away? |  |
+| `b1687542c3` | עִם חָלָב | im chaláv | with milk |  |
+| `ba874ad5aa` | בְּלִי סוּכָּר | bli sukár | without sugar |  |
+| `d1d94d7046` | וּקְרוּאָסוֹן | ukruasón | and a croissant |  |
+| `9c26b07b0f` | זֶה הַכֹּל | ze hakól | that's all |  |
+| `3c1a3b27e0` | חֶשְׁבּוֹן, בְּבַקָּשָׁה | cheshbón, bevakashá | the bill, please |  |
+| `95584bc3fc` | בֹּקֶר טוֹב! מָה אַתְּ רוֹצָה? | bóker tov! ma at rotzá? | conversation: Good morning! What would you like? |  |
+| `86060837b3` | הָפוּךְ, בְּבַקָּשָׁה. | hafúch, bevakashá. | conversation: A latte, please. |  |
+| `db1c4f97d1` | גָּדוֹל, בְּלִי סוּכָּר. | gadól, bli sukár. | conversation: Big, without sugar. |  |
+| `094df293f2` | לָשֶׁבֶת. וּקְרוּאָסוֹן. | lashévet. ukruasón. | conversation: To sit. And a croissant. |  |
+| `7c265933a6` | זֶה הַכֹּל? | ze hakól? | conversation: Is that all? |  |
+| `8b7c8ae863` | כֵּן, זֶה הַכֹּל. תּוֹדָה. | ken, ze hakól. todá. | conversation: Yes, that's all. Thank you. |  |
+
+## Unit 8 · Food
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `c53408c613` | אֲנִי רָעֵב | aní raév | I'm hungry |  |
+| `29344b638b` | אֲנִי צָמֵא | aní tzamé | I'm thirsty |  |
+| `2f1bc977bd` | שׁוּלְחָן לִשְׁנַיִם | shulchán lishnáyim | a table for two |  |
+| `4b05bd8e3e` | אֶפְשָׁר תַּפְרִיט? | efshár tafrít? | may I have the menu? |  |
+| `56780e116f` | מָה אַתָּה מַמְלִיץ? | ma atá mamlítz? | what do you recommend? (to a man) |  |
+| `4cc3e1c020` | מָה אַתְּ מַמְלִיצָה? | ma at mamlítza? | what do you recommend? (to a woman) |  |
+| `31a772544e` | אֲנִי צִמְחוֹנִי | aní tzimchoní | I'm vegetarian |  |
+| `6e4df0d967` | בְּלִי בָּשָׂר | bli basár | without meat |  |
+| `753f28ce7f` | פָלָאפֶל בְּפִיתָה | faláfel bepíta | falafel in a pita |  |
+| `962f8972bf` | עִם הַכֹּל |  | example in the note for: falafel in a pita |  |
+| `0b980e1abb` | זֶה חָרִיף? | ze charíf? | is it spicy? |  |
+| `4e0343339d` | טָעִים מְאוֹד | taím meód | it's very tasty |  |
+| `91f5840ced` | בְּתֵאָבוֹן | beteavón | enjoy your meal |  |
+| `68f9c65b7a` | עֶרֶב טוֹב. שׁוּלְחָן לִשְׁנַיִם, בְּבַקָּשָׁה. | érev tov. shulchán lishnáyim, bevakashá. | conversation: Good evening. A table for two, please. |  |
+| `32c92fd2c6` | בְּבַקָּשָׁה. הִנֵּה הַתַּפְרִיט. | bevakashá. hiné hatafrít. | conversation: Here you are. Here's the menu. |  |
+| `1d4cd27ad3` | הַשְּׁנִיצֶל טָעִים מְאוֹד. | hashnítzel taím meód. | conversation: The schnitzel is very tasty. |  |
+| `1612ec81a7` | אֲנִי צִמְחוֹנִי. | aní tzimchoní. | conversation: I'm vegetarian. |  |
+| `c52f0e09ef` | אָז פָלָאפֶל בְּפִיתָה, עִם הַכֹּל? | az faláfel bepíta, im hakól? | conversation: Then falafel in a pita, with everything? |  |
+| `ebddfff4ee` | כֵּן! זֶה חָרִיף? | ken! ze charíf? | conversation: Yes! Is it spicy? |  |
+| `f1d4195b5b` | קְצָת. בְּתֵאָבוֹן! | ktzat. beteavón! | conversation: A little. Enjoy your meal! |  |
+
+## Unit 9 · Shopping and the market
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `ed6de17dca` | אֲנִי רַק מִסְתַּכֵּל | aní rak mistakél | I'm just looking |  |
+| `70dc6a317a` | זֶה, בְּבַקָּשָׁה | ze, bevakashá | this one, please |  |
+| `d8c34b82db` | אֶפְשָׁר לִמְדּוֹד? | efshár limdód? | can I try it on? |  |
+| `e59bb757fd` | יֵשׁ מִדָּה יוֹתֵר גְּדוֹלָה? | yesh midá yotér gdolá? | is there a bigger size? |  |
+| `b98235c08f` | יוֹתֵר גְּדוֹלָה? | yotér gdolá? | part of: is there a bigger size? |  |
+| `b51573cc16` | אֲנִי אֶקַּח אֶת זֶה | aní ekách et ze | I'll take it |  |
+| `cff1bd4572` | אֶת זֶה | et ze | part of: I'll take it |  |
+| `d72edb51f5` | אֶפְשָׁר שַׂקִּית? | efshár sakít? | may I have a bag? |  |
+| `99c4f6fc72` | זֶה פָּתוּחַ? | ze patúach? | is it open? |  |
+| `e44d32f260` | זֶה סָגוּר | ze sagúr | it's closed |  |
+| `649842c43b` | אֵיפֹה הַסּוּפֶּר? | éifo hasúper? | where is the supermarket? |  |
+| `fa6d4de7ed` | בּוֹא נֵלֵךְ לַשּׁוּק | bo neléch lashúk | let's go to the market (to a man) |  |
+| `c630b6f970` | לַשּׁוּק | lashúk | part of: let's go to the market |  |
+| `e800d5b902` | בּוֹאִי נֵלֵךְ לַשּׁוּק | bói neléch lashúk | let's go to the market (to a woman) |  |
+| `6cf8f53b0c` | קִילוֹ עַגְבָנִיּוֹת | kílo agvaniyót | a kilo of tomatoes |  |
+| `87b91069cf` | שָׁלוֹם, אַתְּ צְרִיכָה עֶזְרָה? | shalóm, at tzrichá ezrá? | conversation: Hello, do you need help? |  |
+| `6b45b52146` | לֹא, תּוֹדָה. אֲנִי רַק מִסְתַּכֵּל. | lo, todá. aní rak mistakél. | conversation: No, thanks. I'm just looking. |  |
+| `b736d27062` | סְלִיחָה, אֶפְשָׁר לִמְדּוֹד? | slichá, efshár limdód? | conversation: Excuse me, can I try it on? |  |
+| `d1fa41ee40` | בָּטַח. | batách. | conversation: Of course. |  |
+| `89c8d6c774` | כֵּן, הִנֵּה. | ken, hiné. | conversation: Yes, here. |  |
+| `d036adc7d8` | יָפֶה! אֲנִי אֶקַּח אֶת זֶה. | yafé! aní ekách et ze. | conversation: Nice! I'll take it. |  |
+| `550090a90d` | אַתְּ רוֹצָה שַׂקִּית? | at rotzá sakít? | conversation: Do you want a bag? |  |
+| `be9d52b34a` | לֹא, תּוֹדָה. | lo, todá. | conversation: No, thanks. |  |
+
+## Unit 10 · Directions
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `70d574c67c` | אֵיפֹה הַתַּחֲנָה? | éifo hatachaná? | where is the station? |  |
+| `4b36bdfe0b` | אֵיךְ מַגִּיעִים לַיָּם? | éich magiím layám? | how do I get to the beach? |  |
+| `9c98c10ecc` | לַיָּם? | layám? | part of: how do I get to the beach? |  |
+| `8936ee1cbf` | יָמִינָה | yamína | to the right |  |
+| `f6ecee468f` | שְׂמֹאלָה | smóla | to the left |  |
+| `a997c5e85c` | יָשָׁר | yashár | straight ahead |  |
+| `03b43fd4e8` | תִּפְנֶה יָמִינָה | tifné yamína | turn right (to a man) |  |
+| `5c786122d0` | תִּפְנִי יָמִינָה | tifní yamína | turn right (to a woman) |  |
+| `c8d85d44b7` | תַּמְשִׁיךְ יָשָׁר | tamshích yashár | keep going straight (to a man) |  |
+| `c2b34cdfdb` | תַּמְשִׁיכִי יָשָׁר | tamshíchi yashár | keep going straight (to a woman) |  |
+| `e63ab25156` | זֶה רָחוֹק? | ze rachók? | is it far? |  |
+| `1766fc9856` | זֶה קָרוֹב | ze karóv | it's close |  |
+| `3bc94c5e42` | זֶה שָׁם | ze sham | it's over there |  |
+| `8fb4782335` | פֹּה |  | example in the note for: it's over there |  |
+| `6fcb41a296` | אֶפְשָׁר לָלֶכֶת בָּרֶגֶל? | efshár laléchet barégel? | can I walk there? |  |
+| `9db52b880a` | בָּרֶגֶל? | barégel? | part of: can I walk there? |  |
+| `a40211187f` | אֲנִי לֹא יוֹדֵעַ אֵיפֹה אֲנִי | aní lo yodéa éifo aní | I don't know where I am |  |
+| `4cf070c1a0` | אֵיפֹה אֲנִי | éifo aní | part of: I don't know where I am |  |
+| `1fd508b478` | סְלִיחָה, אֵיךְ מַגִּיעִים לַיָּם? | slichá, éich magiím layám? | conversation: Excuse me, how do I get to the beach? |  |
+| `204006cae0` | תַּמְשִׁיכִי יָשָׁר, וְאָז תִּפְנִי שְׂמֹאלָה. | tamshíchi yashár, veáz tifní smóla. | conversation: Keep going straight, and then turn left. |  |
+| `2b38c784d7` | לֹא, זֶה קָרוֹב. | lo, ze karóv. | conversation: No, it's close. |  |
+| `045df5f512` | כֵּן, חָמֵשׁ דַּקּוֹת. | ken, chámesh dakót. | conversation: Yes, five minutes. |  |
+
+## Unit 11 · Bus, train and taxi
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `269b5fe18e` | יְרוּשָׁלַיִם | yerushaláyim | Jerusalem |  |
+| `ee8a3c0b2e` | אֵיזֶה אוֹטוֹבּוּס נוֹסֵעַ לִירוּשָׁלַיִם? | éize ótobus noséa lirushaláyim? | which bus goes to Jerusalem? |  |
+| `4db3c2f5e7` | לִירוּשָׁלַיִם? | lirushaláyim? | part of: which bus goes to Jerusalem? |  |
+| `a17c92242f` | נוֹסֵעַ לִירוּשָׁלַיִם? | noséa lirushaláyim? | part of: which bus goes to Jerusalem? |  |
+| `8e98188432` | אֵיפֹה תַּחֲנַת הָרַכֶּבֶת? | éifo tachanát harakévet? | where is the train station? |  |
+| `821fddd8f6` | הָרַכֶּבֶת? | harakévet? | part of: where is the train station? |  |
+| `19a69f08dc` | כַּרְטִיס לְתֵל אָבִיב | kartís letél avív | a ticket to Tel Aviv |  |
+| `b321cc21aa` | לְתֵל אָבִיב | letél avív | part of: a ticket to Tel Aviv |  |
+| `21caea1aad` | מָתַי הָאוֹטוֹבּוּס הַבָּא? | matáy haótobus habá? | when is the next bus? |  |
+| `aed6f6203e` | הַבָּא? | habá? | part of: when is the next bus? |  |
+| `db830c61c7` | כַּמָּה זְמַן זֶה לוֹקֵחַ? | kamá zman ze lokéach? | how long does it take? |  |
+| `29d55b3d30` | זֶה לוֹקֵחַ? | ze lokéach? | part of: how long does it take? |  |
+| `b3cea1e800` | לְתֵל אָבִיב, בְּבַקָּשָׁה | letél avív, bevakashá | to Tel Aviv, please |  |
+| `63680c27e0` | עִם מוֹנֶה, בְּבַקָּשָׁה | im moné, bevakashá | with the meter, please |  |
+| `1022bcbf69` | תַּעֲצוֹר פֹּה, בְּבַקָּשָׁה | taatzór po, bevakashá | stop here, please (to a man) |  |
+| `95ae0b804d` | פֹּה, בְּבַקָּשָׁה | po, bevakashá | part of: stop here, please |  |
+| `5758f0746b` | תַּעַצְרִי פֹּה, בְּבַקָּשָׁה | taatzrí po, bevakashá | stop here, please (to a woman) |  |
+| `dba11cafc2` | אֲנִי יוֹרֵד פֹּה | aní yoréd po | I'm getting off here |  |
+| `401e80fa4b` | סְלִיחָה, אֵיזֶה אוֹטוֹבּוּס נוֹסֵעַ לִירוּשָׁלַיִם? | slichá, éize ótobus noséa lirushaláyim? | conversation: Excuse me, which bus goes to Jerusalem? |  |
+| `456679194e` | אַרְבַּע מֵאוֹת וְחָמֵשׁ. | arbá meót vechámesh. | conversation: Four hundred and five. |  |
+| `242dd38160` | עוֹד עֶשֶׂר דַּקּוֹת. | od éser dakót. | conversation: In ten minutes. |  |
+| `7635ad4303` | שָׁעָה, פָּחוֹת אוֹ יוֹתֵר. | shaá, pachót o yotér. | conversation: An hour, more or less. |  |
+
+## Unit 12 · At the airport
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `f813834480` | בְּרוּכִים הַבָּאִים לְיִשְׂרָאֵל | bruchím habaím leisraél | welcome to Israel |  |
+| `dfcad91b92` | לְיִשְׂרָאֵל | leisraél | part of: welcome to Israel |  |
+| `cdb724e07f` | הִנֵּה הַדַּרְכּוֹן שֶׁלִּי | hiné hadarkón shelí | here's my passport |  |
+| `37a17d09d0` | שֶׁלִּי | shelí | part of: here's my passport |  |
+| `5bfab1c96a` | הַדַּרְכּוֹן שֶׁלִּי | hadarkón shelí | part of: here's my passport |  |
+| `d0f35354e5` | אֲנִי פֹּה בְּחוּפְשָׁה | aní po bechúfsha | I'm here on vacation |  |
+| `958bb7d114` | בְּחוּפְשָׁה | bechúfsha | part of: I'm here on vacation |  |
+| `a8d5b4815a` | לִשְׁבוּעַיִים | lishvuáyim | for two weeks |  |
+| `5d383003e5` | אֲנִי גָּר בְּמָלוֹן | aní gar bemalón | I'm staying at a hotel |  |
+| `1a51f00cee` | בְּמָלוֹן | bemalón | part of: I'm staying at a hotel |  |
+| `ba9fb2b646` | הַטִּיסָה שֶׁלִּי מִתְעַכֶּבֶת | hatisá shelí mitakévet | my flight is delayed |  |
+| `7730fe0167` | מִתְעַכֶּבֶת | mitakévet | part of: my flight is delayed |  |
+| `c168c79878` | אֵיפֹה הַמִּזְוָדָה שֶׁלִּי? | éifo hamizvadá shelí? | where is my suitcase? |  |
+| `df0345d999` | הַמִּזְוָדָה שֶׁלִּי? | hamizvadá shelí? | part of: where is my suitcase? |  |
+| `e67eacfc21` | אֵיפֹה הַיְּצִיאָה? | éifo hayetziá? | where is the exit? |  |
+| `5a52d2c065` | שָׁלוֹם. דַּרְכּוֹן, בְּבַקָּשָׁה. | shalóm. darkón, bevakashá. | conversation: Hello. Passport, please. |  |
+| `c8253c652f` | הִנֵּה הַדַּרְכּוֹן שֶׁלִּי. | hiné hadarkón shelí. | conversation: Here's my passport. |  |
+| `97626229fb` | לָמָּה אַתְּ פֹּה? | láma at po? | conversation: Why are you here? |  |
+| `f64ad12d7c` | אֲנִי פֹּה בְּחוּפְשָׁה. | aní po bechúfsha. | conversation: I'm here on vacation. |  |
+| `d72900e31c` | לְכַמָּה זְמַן? | lechamá zman? | conversation: For how long? |  |
+| `7a95c85597` | לִשְׁבוּעַיִים. אֲנִי גָּר בְּמָלוֹן. | lishvuáyim. aní gar bemalón. | conversation: For two weeks. I'm staying at a hotel. |  |
+| `a40b76684b` | בְּרוּכִים הַבָּאִים לְיִשְׂרָאֵל! | bruchím habaím leisraél! | conversation: Welcome to Israel! |  |
+
+## Unit 13 · Hotel and apartment
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `0b22d77904` | יֵשׁ לִי הַזְמָנָה | yesh li hazmaná | I have a reservation |  |
+| `438b8403f6` | חֶדֶר לִשְׁנֵי לֵילוֹת | chéder lishnéi leilót | a room for two nights |  |
+| `aba7e80e7d` | לִשְׁנֵי לֵילוֹת | lishnéi leilót | part of: a room for two nights |  |
+| `d3b8f0deb0` | מָה הַסִּיסְמָה לָאִינְטֶרְנֶט? | ma hasismá laínternet? | what's the internet password? |  |
+| `8907a8b00a` | לָאִינְטֶרְנֶט? | laínternet? | part of: what's the internet password? |  |
+| `26d01c0e85` | מָתַי אֲרוּחַת בֹּקֶר? | matáy aruchát bóker? | when is breakfast? |  |
+| `3d715234fa` | אֲרוּחַת בֹּקֶר? | aruchát bóker? | part of: when is breakfast? |  |
+| `2bf8f19876` | הַמַּזְגָן לֹא עוֹבֵד | hamazgán lo ovéd | the air conditioner doesn't work |  |
+| `1f10d31955` | לֹא עוֹבֵד | lo ovéd | part of: the air conditioner doesn't work |  |
+| `497a75c6bc` | אֵין מַיִם חַמִּים | ein máyim chamím | there's no hot water |  |
+| `452590afa0` | מַיִם חַמִּים | máyim chamím | part of: there's no hot water |  |
+| `278cac6d51` | אִיבַּדְתִּי אֶת הַמַּפְתֵּחַ | ibádti et hamaftéach | I lost the key |  |
+| `e7ad7f5598` | הַמַּפְתֵּחַ | hamaftéach | part of: I lost the key |  |
+| `10fd75792b` | אֶפְשָׁר לְהַשְׁאִיר פֹּה אֶת הַתִּיקִים? | efshár lehash'ír po et hatikím? | can I leave my bags here? |  |
+| `99357a360d` | אֶת הַתִּיקִים? | et hatikím? | part of: can I leave my bags here? |  |
+| `10d9e8580b` | עֶרֶב טוֹב. יֵשׁ לִי הַזְמָנָה. | érev tov. yesh li hazmaná. | conversation: Good evening. I have a reservation. |  |
+| `0b352cd56a` | חֶדֶר לִשְׁנֵי לֵילוֹת. הִנֵּה הַמַּפְתֵּחַ. | chéder lishnéi leilót. hiné hamaftéach. | conversation: A room for two nights. Here's the key. |  |
+| `10fc7bd332` | מִשֶּׁבַע עַד עֶשֶׂר. | mishéva ad éser. | conversation: From seven to ten. |  |
+| `055d3bdffd` | וּמָה הַסִּיסְמָה לָאִינְטֶרְנֶט? | umá hasismá laínternet? | conversation: And what's the internet password? |  |
+| `0737adae52` | זֶה בַּחֶדֶר. לַיְלָה טוֹב! | ze bachéder. láila tov! | conversation: It's in the room. Good night! |  |
+
+## Unit 14 · About you
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `3c93eb174e` | אֵיפֹה אַתָּה גָּר? | éifo atá gar? | where do you live? (to a man) |  |
+| `2faa2158bf` | אֵיפֹה אַתְּ גָּרָה? | éifo at gára? | where do you live? (to a woman) |  |
+| `25940078af` | אֲנִי גָּר בְּאַמֶרִיקָה | aní gar beamérika | I live in America |  |
+| `15cf33cf0b` | מָה אַתָּה עוֹשֶׂה? | ma atá osé? | what do you do? (to a man) |  |
+| `5caf8c875c` | מָה אַתְּ עוֹשָׂה? | ma at osá? | what do you do? (to a woman) |  |
+| `ad7b0fc1ec` | אֲנִי עוֹבֵד בְּהַיְטֶק | aní ovéd beháitek | I work in tech |  |
+| `f4388b2ef1` | בְּהַיְטֶק | beháitek | part of: I work in tech |  |
+| `f9e875e2b5` | אֲנִי סְטוּדֶנְט | aní studént | I'm a student |  |
+| `87e2462bf0` | בֶּן כַּמָּה אַתָּה? | ben kamá atá? | how old are you? (to a man) |  |
+| `8488784a2a` | בַּת כַּמָּה אַתְּ? | bat kamá at? | how old are you? (to a woman) |  |
+| `8331c6f904` | אֲנִי בֶּן שְׁלוֹשִׁים | aní ben shloshím | I'm thirty |  |
+| `6eee2962f8` | אַתָּה נָשׂוּי? | atá nasúi? | are you married? (to a man) |  |
+| `dc15ce4c8d` | אַתְּ נְשׂוּאָה? | at nesuá? | are you married? (to a woman) |  |
+| `11c642b131` | אֲנִי נָשׂוּי | aní nasúi | I'm married |  |
+| `be36f8ba5e` | אֲנִי רַוָּק | aní ravák | I'm single |  |
+| `e6033754d3` | זֹאת הַפַּעַם הָרִאשׁוֹנָה שֶׁלִּי בָּאָרֶץ | zot hapáam harishoná shelí baáretz | this is my first time in Israel |  |
+| `6a472a2ed7` | בָּאָרֶץ | baáretz | part of: this is my first time in Israel |  |
+| `ddd5a5a169` | שֶׁלִּי בָּאָרֶץ | shelí baáretz | part of: this is my first time in Israel |  |
+| `1119098dcd` | אֲנִי גָּר בְּאַמֶרִיקָה. | aní gar beamérika. | conversation: I live in America. |  |
+| `ab1587a9f4` | וּמָה אַתְּ עוֹשָׂה? | umá at osá? | conversation: And what do you do? |  |
+| `62b6c49e4e` | אֲנִי עוֹבֵד בְּהַיְטֶק. | aní ovéd beháitek. | conversation: I work in tech. |  |
+| `50325e82c1` | כֵּן, וְיֵשׁ לִי שְׁנֵי יְלָדִים. | ken, veyésh li shnéi yeladím. | conversation: Yes, and I have two children. |  |
+| `cfb145b551` | זֹאת הַפַּעַם הָרִאשׁוֹנָה שֶׁלִּי בָּאָרֶץ. | zot hapáam harishoná shelí baáretz. | conversation: This is my first time in Israel. |  |
+| `2264ba9dbd` | וָאוּ! בְּרוּכִים הַבָּאִים! | váu! bruchím habaím! | conversation: Wow! Welcome! |  |
+
+## Unit 15 · Family
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `4d8088753c` | מִשְׁפָּחָה | mishpachá | family |  |
+| `3a035c0216` | אִשְׁתִּי | ishtí | my wife |  |
+| `ce716bc7ae` | בַּעֲלִי | baalí | my husband |  |
+| `d4a3a136c2` | יֵשׁ לִי שְׁנֵי יְלָדִים | yesh li shnéi yeladím | I have two children |  |
+| `f264f71449` | שְׁנֵי יְלָדִים | shnéi yeladím | part of: I have two children |  |
+| `82ff96a20f` | יֵשׁ לִי בֵּן וּבַת | yesh li ben uvát | I have a son and a daughter |  |
+| `67550eed40` | בֵּן וּבַת | ben uvát | part of: I have a son and a daughter |  |
+| `eebad7a22d` | יֵשׁ לְךָ יְלָדִים? | yesh lechá yeladím? | do you have children? (to a man) |  |
+| `6823988b95` | יֵשׁ לָךְ יְלָדִים? | yesh lach yeladím? | do you have children? (to a woman) |  |
+| `6549c4377a` | אִמָּא שֶׁלִּי | íma shelí | my mom |  |
+| `21ba0bc7ff` | אַבָּא שֶׁלִּי | ába shelí | my dad |  |
+| `deab4f5d07` | זֶה הָאָח שֶׁלִּי | ze haách shelí | this is my brother |  |
+| `34fd07e3ca` | הָאָח שֶׁלִּי | haách shelí | part of: this is my brother |  |
+| `a15d8ee57c` | זֹאת הָאָחוֹת שֶׁלִּי | zot haachót shelí | this is my sister |  |
+| `9224572fa8` | הָאָחוֹת שֶׁלִּי | haachót shelí | part of: this is my sister |  |
+| `1c4eecb12f` | סַבָּא וְסַבְתָא | sába vesávta | grandpa and grandma |  |
+| `b6ba8841b5` | וּמִי זֹאת? | umí zot? | conversation: And who is she? |  |
+| `d5c77ee2da` | זֹאת אִמָּא שֶׁלִּי. | zot íma shelí. | conversation: This is my mom. |  |
+| `3b3acf07d5` | כֵּן, יֵשׁ לִי בֵּן וּבַת. | ken, yesh li ben uvát. | conversation: Yes, I have a son and a daughter. |  |
+| `8876a7b54b` | מִשְׁפָּחָה יָפָה! | mishpachá yafá! | conversation: A beautiful family! |  |
+
+## Unit 16 · Friends and free time
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `85573f2512` | מָה אַתָּה אוֹהֵב לַעֲשׂוֹת? | ma atá ohév laasót? | what do you like to do? (to a man) |  |
+| `2ef71fe569` | לַעֲשׂוֹת? | laasót? | part of: what do you like to do? |  |
+| `998bb2ea3a` | מָה אַתְּ אוֹהֶבֶת לַעֲשׂוֹת? | ma at ohévet laasót? | what do you like to do? (to a woman) |  |
+| `f393f26154` | אֲנִי אוֹהֵב מוּזִיקָה | aní ohév múzika | I love music |  |
+| `8fd91a43c5` | מוּזִיקָה | múzika | part of: I love music |  |
+| `57f69b5988` | אֲנִי אוֹהֵב לִקְרוֹא | aní ohév likró | I like to read |  |
+| `186737369b` | אֲנִי אוֹהֵב לְטַיֵּל | aní ohév letayél | I like to travel |  |
+| `c808f44681` | מָה אַתָּה עוֹשֶׂה הָעֶרֶב? | ma atá osé haérev? | what are you doing tonight? (to a man) |  |
+| `06d42ef4a6` | הָעֶרֶב? | haérev? | part of: what are you doing tonight? |  |
+| `2a8dbdf235` | מָה אַתְּ עוֹשָׂה הָעֶרֶב? | ma at osá haérev? | what are you doing tonight? (to a woman) |  |
+| `35155f1885` | אַתָּה רוֹצֶה לְהִיפָּגֵשׁ? | atá rotzé lehipagésh? | do you want to meet up? (to a man) |  |
+| `55f4d378ee` | אַתְּ רוֹצָה לְהִיפָּגֵשׁ? | at rotzá lehipagésh? | do you want to meet up? (to a woman) |  |
+| `2e33d25eb0` | אֲנִי פָּנוּי | aní panúi | I'm free |  |
+| `074c04c8b9` | בְּשִׂמְחָה | besimchá | with pleasure, gladly |  |
+| `490b0f5aeb` | זֶה חָבֵר שֶׁלִּי | ze chavér shelí | this is my friend |  |
+| `5f7a0aba31` | זֹאת חֲבֵרָה שֶׁלִּי |  | example in the note for: this is my friend |  |
+| `af77b7696c` | יַאלְלָה | yálla | come on, let's go |  |
+| `e103aec3c1` | סַבָּבָּה | sababá | cool, great, no problem |  |
+| `54177ed5aa` | אֲנִי אוֹהֵב מוּזִיקָה, וַאֲנִי אוֹהֵב לְטַיֵּל. | aní ohév múzika, vaaní ohév letayél. | conversation: I love music, and I like to travel. |  |
+| `5758efed6e` | אֲנִי פָּנוּי. | aní panúi. | conversation: I'm free. |  |
+| `554e3f582a` | בְּשִׂמְחָה! | besimchá! | conversation: Gladly! |  |
+| `235404f3a9` | סַבָּבָּה. בִּשְׁמוֹנֶה בָּעֶרֶב? | sababá. bishmóne baérev? | conversation: Great. At eight in the evening? |  |
+| `2c40e7d0e6` | יַאלְלָה! | yálla! | conversation: Let's do it! |  |
+
+## Unit 17 · Days of the week
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `a2a78d5f6c` | הַיּוֹם | hayóm | today |  |
+| `0eea42b5dd` | מָחָר | machár | tomorrow |  |
+| `38b6c0f30f` | אֶתְמוֹל | etmól | yesterday |  |
+| `6e37691617` | יוֹם רִאשׁוֹן | yom rishón | Sunday |  |
+| `920745ecc6` | יוֹם שֵׁנִי | yom shení | Monday |  |
+| `87be53f7b4` | יוֹם שְׁלִישִׁי | yom shlishí | Tuesday |  |
+| `143d377197` | יוֹם רְבִיעִי | yom revií | Wednesday |  |
+| `d57d60a418` | יוֹם חֲמִישִׁי | yom chamishí | Thursday |  |
+| `0c40f3a848` | יוֹם שִׁישִּׁי | yom shishí | Friday |  |
+| `a27f5f8a9d` | שַׁבָּת | shabát | Saturday, the Sabbath |  |
+| `f943cf9ef8` | אֵיזֶה יוֹם הַיּוֹם? | éize yom hayóm? | what day is it today? |  |
+| `43a6ebaf3e` | נִתְרָאֶה מָחָר | nitraé machár | see you tomorrow |  |
+| `826934d292` | בַּשָּׁבוּעַ הַבָּא | bashavúa habá | next week |  |
+| `5dddd06084` | הַיּוֹם יוֹם חֲמִישִׁי. | hayóm yom chamishí. | conversation: Today is Thursday. |  |
+| `ef6d2e4467` | וּמָחָר יוֹם שִׁישִּׁי? | umachár yom shishí? | conversation: And tomorrow is Friday? |  |
+| `e179acd40c` | כֵּן. מָחָר הַכֹּל נִסְגָּר מוּקְדָּם. | ken. machár hakól nisgár mukdám. | conversation: Yes. Tomorrow everything closes early. |  |
+| `8bb2425e18` | אָז נִתְרָאֶה בְּיוֹם רִאשׁוֹן? | az nitraé beyóm rishón? | conversation: So see you on Sunday? |  |
+| `2d77c9085f` | בְּיוֹם רִאשׁוֹן אֲנִי עוֹבֵד... בְּיוֹם שֵׁנִי? | beyóm rishón aní ovéd... beyóm shení? | conversation: On Sunday I'm working... on Monday? |  |
+| `9fb6937991` | סַבָּבָּה. נִתְרָאֶה בְּיוֹם שֵׁנִי! | sababá. nitraé beyóm shení! | conversation: Great. See you on Monday! |  |
+
+## Unit 18 · Telling time
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `d635f52461` | מָה הַשָּׁעָה? | ma hashaá? | what time is it? |  |
+| `7c0192aaf3` | הַשָּׁעָה אַחַת | hashaá achát | it's one o'clock |  |
+| `ee2cc52154` | שָׁלוֹשׁ וָחֵצִי | shalósh vachétzi | half past three |  |
+| `8b3ff95219` | וָחֵצִי | vachétzi | part of: half past three |  |
+| `743efdb9d5` | אַרְבַּע וָרֶבַע | árba varéva | a quarter past four |  |
+| `bdcc8fc7e6` | בְּאֵיזוֹ שָׁעָה? | beéizo shaá? | at what time? |  |
+| `f82851f167` | בִּשְׁמוֹנֶה בָּעֶרֶב | bishmóne baérev | at eight in the evening |  |
+| `28d4fa9f96` | בָּעֶרֶב | baérev | part of: at eight in the evening |  |
+| `f38fb30496` | בַּבֹּקֶר | babóker | in the morning |  |
+| `78841b8efa` | אֲנִי מְאַחֵר | aní meachér | I'm running late |  |
+| `c9ee2d49eb` | עוֹד חָמֵשׁ דַּקּוֹת | od chámesh dakót | in five more minutes |  |
+| `3df656c917` | חָמֵשׁ דַּקּוֹת | chámesh dakót | part of: in five more minutes |  |
+| `e411b360bb` | רַק רֶגַע | rak réga | just a moment |  |
+| `681fdf8afc` | הַלּוֹ? אֵיפֹה אַתְּ? | haló? éifo at? | conversation: Hello? Where are you? |  |
+| `6611672c59` | סְלִיחָה, אֲנִי מְאַחֵר. | slichá, aní meachér. | conversation: Sorry, I'm running late. |  |
+| `3cb83a6d09` | שָׁלוֹשׁ וָחֵצִי. | shalósh vachétzi. | conversation: Half past three. |  |
+| `e25633a809` | וּמָתַי אַתְּ פֹּה? | umatáy at po? | conversation: And when will you be here? |  |
+| `76f9db8517` | עוֹד חָמֵשׁ דַּקּוֹת. | od chámesh dakót. | conversation: In five more minutes. |  |
+| `502ccee0d1` | לֹא נוֹרָא. יֵשׁ לִי זְמַן. | lo norá. yesh li zman. | conversation: No big deal. I have time. |  |
+
+## Unit 19 · Weather
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `4e885b5060` | חַם מְאוֹד הַיּוֹם | cham meód hayóm | it's very hot today |  |
+| `f6ac1dd11f` | קַר | kar | it's cold |  |
+| `87a967e941` | יוֹרֵד גֶּשֶׁם | yoréd géshem | it's raining |  |
+| `118f351631` | מֶזֶג אֲוִיר נָעִים | mézeg avír naím | nice weather |  |
+| `80a29da11e` | אֵיךְ מֶזֶג הָאֲוִיר מָחָר? | éich mézeg haavír machár? | what's the weather tomorrow? |  |
+| `de0e4775db` | חַם לִי | cham li | I'm hot |  |
+| `bfff545a16` | קַר לִי | kar li | I'm cold |  |
+| `dd11b1c2b5` | יֵשׁ שָׁרָב | yesh sharáv | it's a heatwave |  |
+| `2b517b13ef` | תִּשְׁתֶּה מַיִם | tishté máyim | drink water! (to a man) |  |
+| `81ded35afc` | תִּשְׁתִּי מַיִם | tishtí máyim | drink water! (to a woman) |  |
+| `fe7ac81d89` | חַם מְאוֹד הַיּוֹם! | cham meód hayóm! | conversation: It's very hot today! |  |
+| `8cbf2fdf82` | כֵּן, יֵשׁ שָׁרָב. | ken, yesh sharáv. | conversation: Yes, it's a heatwave. |  |
+| `91c5b53c5f` | חַם לִי. אֲנִי צָמֵא. | cham li. aní tzamé. | conversation: I'm hot. I'm thirsty. |  |
+| `f169ca1305` | תִּשְׁתִּי מַיִם! | tishtí máyim! | conversation: Drink water! |  |
+| `281fae7ff2` | מָחָר יוֹתֵר נָעִים. | machár yotér naím. | conversation: Tomorrow is nicer. |  |
+
+## Unit 20 · Feelings
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `167a370d5a` | אֲנִי שָׂמֵחַ | aní saméach | I'm happy |  |
+| `dc7348084a` | אֲנִי עָיֵף | aní ayéf | I'm tired |  |
+| `b580d43146` | אֲנִי עָצוּב | aní atzúv | I'm sad |  |
+| `b0ff295245` | מְשַׁעֲמֵם לִי | meshaamém li | I'm bored |  |
+| `3809859714` | אֲנִי מִתְרַגֵּשׁ | aní mitragésh | I'm excited |  |
+| `57b6c38fd2` | אֲנִי בְּלַחַץ | aní belachátz | I'm stressed |  |
+| `4e0e6012e4` | אַתָּה בְּסֵדֶר? | atá beséder? | are you okay? (to a man) |  |
+| `c10512d0a7` | אַתְּ בְּסֵדֶר? | at beséder? | are you okay? (to a woman) |  |
+| `651277bc09` | אַל תִּדְאַג | al tidág | don't worry (to a man) |  |
+| `c988577aa7` | אַל תִּדְאֲגִי | al tidagí | don't worry (to a woman) |  |
+| `5cf48e252b` | אֲנִי שָׂמֵחַ לִשְׁמוֹעַ | aní saméach lishmóa | I'm glad to hear it |  |
+| `fac35c372d` | לִשְׁמוֹעַ | lishmóa | part of: I'm glad to hear it |  |
+| `f9e62d08a0` | אֲנִי מִתְגַּעְגֵּעַ אֵלֶיךָ | aní mitgaagéa eléicha | I miss you (to a man) |  |
+| `e09669f511` | אֵלֶיךָ | eléicha | part of: I miss you |  |
+| `0044b7bd03` | אֲנִי מִתְגַּעְגֵּעַ אֵלַיִךְ | aní mitgaagéa eláyich | I miss you (to a woman) |  |
+| `bcfc9dd2c1` | אֵלַיִךְ | eláyich | part of: I miss you |  |
+| `ac39a041a9` | מָה נִשְׁמָע? אַתְּ בְּסֵדֶר? | ma nishmá? at beséder? | conversation: How's it going? Are you okay? |  |
+| `09873f518e` | אֲנִי עָיֵף, וַאֲנִי קְצָת בְּלַחַץ. | aní ayéf, vaaní ktzat belachátz. | conversation: I'm tired, and I'm a bit stressed. |  |
+| `d318a62869` | אַל תִּדְאֲגִי. הַכֹּל יִהְיֶה בְּסֵדֶר. | al tidagí. hakól yihyé beséder. | conversation: Don't worry. Everything will be okay. |  |
+| `c2b718b315` | תּוֹדָה. וּמָה אִתָּךְ? | todá. umá itách? | conversation: Thanks. And how about you? |  |
+| `8de8178a76` | אֲנִי שָׂמֵחַ! מָחָר יֵשׁ לִי חוּפְשָׁה. | aní saméach! machár yesh li chúfsha. | conversation: I'm happy! Tomorrow I have a vacation. |  |
+| `11f4783a81` | אֲנִי שָׂמֵחַ לִשְׁמוֹעַ! | aní saméach lishmóa! | conversation: I'm glad to hear it! |  |
+
+## Unit 21 · Health
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `4bd4ece4c7` | אֲנִי מַרְגִּישׁ לֹא טוֹב | aní margísh lo tov | I don't feel well |  |
+| `5a196b5431` | לֹא טוֹב | lo tov | part of: I don't feel well |  |
+| `32ba596428` | כּוֹאֵב לִי הָרֹאשׁ | koév li harósh | I have a headache |  |
+| `c3bca34e7f` | כּוֹאֶבֶת לִי הַבֶּטֶן | koévet li habéten | my stomach hurts |  |
+| `da9f16d564` | אֵיפֹה בֵּית הַמִּרְקַחַת? | éifo béit hamirkáchat? | where is the pharmacy? |  |
+| `ce9c7f970d` | בֵּית הַמִּרְקַחַת? | béit hamirkáchat? | part of: where is the pharmacy? |  |
+| `e695f3f355` | אֲנִי צָרִיךְ רוֹפֵא | aní tzarích rofé | I need a doctor |  |
+| `b9463b9a52` | תַּזְמִין אַמְבּוּלַנְס | tazmín ámbulans | call an ambulance (to a man) |  |
+| `17e2534914` | תַּזְמִינִי אַמְבּוּלַנְס | tazmíni ámbulans | call an ambulance (to a woman) |  |
+| `91ddcf1dcb` | אֲנִי אַלֶרְגִּי לְבָטְנִים | aní alérgi lebotním | I'm allergic to peanuts |  |
+| `dacb5503f2` | לְבָטְנִים | lebotním | part of: I'm allergic to peanuts |  |
+| `8079d56758` | תְּרוּפָה | trufá | medicine |  |
+| `9b868d790b` | רְפוּאָה שְׁלֵמָה | refuá shlemá | get well soon |  |
+| `456bfdc02f` | לַבְּרִיאוּת | labriút | bless you (after a sneeze) |  |
+| `2d3e756e3f` | הַצִּילוּ! | hatzílu! | help! |  |
+| `df5bd61c79` | שָׁלוֹם. אֲנִי מַרְגִּישׁ לֹא טוֹב. | shalóm. aní margísh lo tov. | conversation: Hello. I don't feel well. |  |
+| `3eb958a83a` | מָה כּוֹאֵב לָךְ? | ma koév lach? | conversation: What hurts? |  |
+| `636c65f58d` | כּוֹאֵב לִי הָרֹאשׁ. | koév li harósh. | conversation: I have a headache. |  |
+| `bb761ddcea` | אַתְּ אַלֶרְגִּית לְמַשֶּׁהוּ? | at alérgit lemáshehu? | conversation: Are you allergic to anything? |  |
+| `d2ada9736b` | לֹא. | lo. | conversation: No. |  |
+| `2b6cdbf202` | הִנֵּה תְּרוּפָה. רְפוּאָה שְׁלֵמָה! | hiné trufá. refuá shlemá! | conversation: Here is some medicine. Get well soon! |  |
+| `14434584f4` | תּוֹדָה רַבָּה. | todá rabá. | conversation: Thank you very much. |  |
+
+## Unit 22 · On the phone
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `811bf584eb` | הַלּוֹ? | haló? | hello? (on the phone) |  |
+| `e2c4eb1cc2` | מִי מְדַבֵּר? | mi medabér? | who's speaking? |  |
+| `c7122f3140` | זֶה אֲנִי | ze aní | it's me |  |
+| `62a7b75e65` | אַתָּה שׁוֹמֵעַ אוֹתִי? | atá shoméa otí? | can you hear me? (to a man) |  |
+| `c0e8b3ad91` | אוֹתִי? | otí? | part of: can you hear me? |  |
+| `12d840e321` | אַתְּ שׁוֹמַעַת אוֹתִי? | at shomáat otí? | can you hear me? (to a woman) |  |
+| `0ecd2410f7` | אֲנִי לֹא שׁוֹמֵעַ | aní lo shoméa | I can't hear |  |
+| `7406391416` | אֲנִי אֶחְזוֹר אֵלֶיךָ | aní echzór eléicha | I'll call you back (to a man) |  |
+| `108cf3588e` | אֲנִי אֶחְזוֹר אֵלַיִךְ | aní echzór eláyich | I'll call you back (to a woman) |  |
+| `18ad656649` | תִּשְׁלַח לִי הוֹדָעָה | tishlách li hodaá | send me a message (to a man) |  |
+| `be7459b883` | לִי הוֹדָעָה | li hodaá | part of: send me a message |  |
+| `08c49ebec3` | תִּשְׁלְחִי לִי הוֹדָעָה | tishlechí li hodaá | send me a message (to a woman) |  |
+| `660d6cc947` | בַּוַּואטְסְאַפּ | bawátsap | on WhatsApp |  |
+| `30366ea9ae` | נְדַבֵּר אַחַר כָּךְ | nedabér achár kach | we'll talk later |  |
+| `9c4e807b45` | אַחַר כָּךְ | achár kach | part of: we'll talk later |  |
+| `32adcf1fe4` | טָעוּת בַּמִּסְפָּר | taút bamispár | wrong number |  |
+| `0271a02696` | הַלּוֹ? מִי מְדַבֵּר? | haló? mi medabér? | conversation: Hello? Who's speaking? |  |
+| `23b826b78f` | זֶה אֲנִי! אַתְּ שׁוֹמַעַת אוֹתִי? | ze aní! at shomáat otí? | conversation: It's me! Can you hear me? |  |
+| `83b05a0a6b` | לֹא טוֹב. אֲנִי לֹא שׁוֹמֵעַ. | lo tov. aní lo shoméa. | conversation: Not well. I can't hear. |  |
+| `ed9f7811d7` | אֲנִי אֶחְזוֹר אֵלַיִךְ. | aní echzór eláyich. | conversation: I'll call you back. |  |
+| `ee2c701c82` | אוֹ תִּשְׁלְחִי לִי הוֹדָעָה בַּוַּואטְסְאַפּ. | o tishlechí li hodaá bawátsap. | conversation: Or send me a message on WhatsApp. |  |
+| `5c4a7234ca` | סַבָּבָּה. נְדַבֵּר אַחַר כָּךְ! | sababá. nedabér achár kach! | conversation: Great. We'll talk later! |  |
+
+## Unit 23 · Shabbat and holidays
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `815006d25c` | חַג שָׂמֵחַ | chag saméach | happy holiday |  |
+| `d4133f9455` | שָׁנָה טוֹבָה | shaná tová | happy new year |  |
+| `68f809907f` | שָׁבוּעַ טוֹב | shavúa tov | have a good week |  |
+| `fabf62676b` | מָה אַתָּה עוֹשֶׂה בְּשַׁבָּת? | ma atá osé beshabát? | what are you doing on Shabbat? (to a man) |  |
+| `5f683de4ec` | בְּשַׁבָּת? | beshabát? | part of: what are you doing on Shabbat? |  |
+| `d643304468` | מָה אַתְּ עוֹשָׂה בְּשַׁבָּת? | ma at osá beshabát? | what are you doing on Shabbat? (to a woman) |  |
+| `d4859e2ec0` | אֲנַחְנוּ מוּזְמָנִים לַאֲרוּחַת שַׁבָּת | anáchnu muzmaním laaruchát shabát | we're invited to Shabbat dinner |  |
+| `4b58be672e` | לַאֲרוּחַת שַׁבָּת | laaruchát shabát | part of: we're invited to Shabbat dinner |  |
+| `172be953ae` | הַכֹּל סָגוּר בְּשַׁבָּת | hakól sagúr beshabát | everything's closed on Shabbat |  |
+| `340ffca7f6` | מַזָּל טוֹב | mazál tov | congratulations |  |
+| `fccfdf21aa` | יוֹם הוּלֶדֶת שָׂמֵחַ | yom hulédet saméach | happy birthday |  |
+| `f861fa3e27` | לְחַיִּים! | lechayím! | cheers! |  |
+| `1f35f57a61` | אֲנַחְנוּ מוּזְמָנִים לַאֲרוּחַת שַׁבָּת. | anáchnu muzmaním laaruchát shabát. | conversation: We're invited to Shabbat dinner. |  |
+| `09b411a927` | יָפֶה! הַכֹּל סָגוּר בְּשַׁבָּת. | yafé! hakól sagúr beshabát. | conversation: Nice! Everything's closed on Shabbat. |  |
+| `385e01c2d1` | אֲנִי יוֹדֵעַ. שַׁבָּת שָׁלוֹם! | aní yodéa. shabát shalóm! | conversation: I know. Have a good Shabbat! |  |
+| `01c935a5e7` | שַׁבָּת שָׁלוֹם! | shabát shalóm! | conversation: Have a good Shabbat! |  |
+
+## Unit 24 · Faith
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `9dfcd43a99` | אֱלֹהִים | elohím | God |  |
+| `a027c6e6d4` | אֱלֹהִים אוֹהֵב אוֹתְךָ | elohím ohév otchá | God loves you (to a man) |  |
+| `46d68d0eec` | אוֹהֵב אוֹתְךָ | ohév otchá | part of: God loves you |  |
+| `88622512c5` | אֱלֹהִים אוֹהֵב אוֹתָךְ | elohím ohév otách | God loves you (to a woman) |  |
+| `5ef61d83a3` | אוֹהֵב אוֹתָךְ | ohév otách | part of: God loves you |  |
+| `174588f8ec` | שֶׁאֱלֹהִים יְבָרֵךְ אוֹתְךָ | sheelohím yevaréch otchá | God bless you (to a man) |  |
+| `12d8d3af6d` | יְבָרֵךְ אוֹתְךָ | yevaréch otchá | part of: God bless you |  |
+| `6cc944305d` | שֶׁאֱלֹהִים יְבָרֵךְ אוֹתָךְ | sheelohím yevaréch otách | God bless you (to a woman) |  |
+| `d55bf164e0` | יְבָרֵךְ אוֹתָךְ | yevaréch otách | part of: God bless you |  |
+| `17e5e23ed3` | אֶפְשָׁר לְהִתְפַּלֵּל עָלֶיךָ? | efshár lehitpalél alécha? | may I pray for you? (to a man) |  |
+| `65246d6371` | לְהִתְפַּלֵּל עָלֶיךָ? | lehitpalél alécha? | part of: may I pray for you? |  |
+| `33de3b0b2d` | אֶפְשָׁר לְהִתְפַּלֵּל עָלַיִךְ? | efshár lehitpalél aláyich? | may I pray for you? (to a woman) |  |
+| `89b59608dd` | לְהִתְפַּלֵּל עָלַיִךְ? | lehitpalél aláyich? | part of: may I pray for you? |  |
+| `0b0548d102` | אֲנִי מִתְפַּלֵּל כָּל יוֹם | aní mitpalél kol yom | I pray every day |  |
+| `1fd4210fec` | כָּל יוֹם | kol yom | part of: I pray every day |  |
+| `16b9b65b32` | אֲנִי מַאֲמִין בֶּאֱלֹהִים | aní maamín beelohím | I believe in God |  |
+| `5c28dcc2df` | הַתַּנַ״ךְ | hatanách | the Bible (the Hebrew Bible) |  |
+| `8c38ed121a` | הַבְּרִית הַחֲדָשָׁה | habrít hachadashá | the New Testament |  |
+| `65bc45c9d0` | כְּנֵסִיָּה | knesiyá | church |  |
+| `2c3fc3215e` | בֵּית כְּנֶסֶת | béit knéset | synagogue |  |
+| `b62851a2e4` | אָמֵן | amén | amen |  |
+| `11f3bce539` | הַלְלוּיָהּ | halleluyá | hallelujah |  |
+| `f0ec7b67fc` | אַתְּ מַאֲמִינָה בֶּאֱלֹהִים? | at maamína beelohím? | conversation: Do you believe in God? |  |
+| `44e9fe1626` | כֵּן. אֲנִי מִתְפַּלֵּל כָּל יוֹם. | ken. aní mitpalél kol yom. | conversation: Yes. I pray every day. |  |
+| `7908bca6a6` | יָפֶה. יֵשׁ לִי בְּעָיָה עִם הָעֲבוֹדָה. | yafé. yesh li beayá im haavodá. | conversation: Nice. I have a problem at work. |  |
+| `f8c9154166` | בְּשִׂמְחָה. תּוֹדָה. | besimchá. todá. | conversation: Gladly. Thank you. |  |
+| `236ec4ea5d` | אֱלֹהִים אוֹהֵב אוֹתָךְ. | elohím ohév otách. | conversation: God loves you. |  |
+| `6851ca3612` | אָמֵן. | amén. | conversation: Amen. |  |
+
+## Unit 25 · Reactions
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `0d92719926` | בֶּאֱמֶת? | beemét? | really? |  |
+| `bda608223a` | בָּטַח | batách | of course, sure |  |
+| `a3dba0733c` | מָה פִּתְאוֹם! | ma pitóm! | no way! not at all! |  |
+| `6aa82c9106` | וָאוּ | váu | wow |  |
+| `7898af14aa` | מְעוּלֶה! | meulé! | excellent! |  |
+| `823774bcb5` | חֲבָל | chavál | what a shame |  |
+| `da548033cb` | חֲבָל עַל הַזְּמַן |  | example in the note for: what a shame |  |
+| `45255bc40c` | אֲנִי מַסְכִּים | aní maskím | I agree |  |
+| `a870755a12` | אוּלַי | uláy | maybe |  |
+| `5b4f3e6188` | בְּדִיּוּק | bediyúk | exactly |  |
+| `285264256e` | לֹא נוֹרָא | lo norá | no big deal |  |
+| `cd30f4f476` | תַּכְלֶס | táchles | bottom line, let's get to the point |  |
+| `29f42f18d4` | מָחָר אֲנִי נוֹסֵעַ לִירוּשָׁלַיִם. | machár aní noséa lirushaláyim. | conversation: Tomorrow I'm going to Jerusalem. |  |
+| `2583fab8a8` | בֶּאֱמֶת? וָאוּ! | beemét? váu! | conversation: Really? Wow! |  |
+| `8dea8ee60d` | אַתְּ רוֹצָה לִנְסוֹעַ בָּאוֹטוֹבּוּס? | at rotzá linsóa baótobus? | conversation: Do you want to go by bus? |  |
+| `dcf35d4a03` | אוּלַי. אוֹ בָּרַכֶּבֶת. | uláy. o barakévet. | conversation: Maybe. Or by train. |  |
+| `e1404d9069` | בְּדִיּוּק, הָרַכֶּבֶת מְעוּלָה. | bediyúk, harakévet meulá. | conversation: Exactly, the train is excellent. |  |
+| `ad87d7d0fa` | אֲנִי מַסְכִּים. תַּכְלֶס, זֶה יוֹתֵר טוֹב. | aní maskím. táchles, ze yotér tov. | conversation: I agree. Bottom line, it's better. |  |
+
+## Unit 26 · Around town
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `58a83bccfd` | בּוֹא נֵלֵךְ לַיָּם | bo neléch layám | let's go to the beach (to a man) |  |
+| `38e3dbd2d8` | בּוֹאִי נֵלֵךְ לַיָּם | bói neléch layám | let's go to the beach (to a woman) |  |
+| `3ac3ac9cab` | הָעִיר הָעַתִּיקָה | haír haatiká | the Old City |  |
+| `733368aa4d` | הַכּוֹתֶל | hakótel | the Western Wall |  |
+| `5e5051cbee` | הַמּוּזֵיאוֹן | hamuzeón | the museum |  |
+| `97d9a2f052` | מֶרְכַּז הָעִיר | merkáz haír | the city center |  |
+| `b08cc4fb24` | אֵיפֹה יֵשׁ כַּסְפּוֹמָט? | éifo yesh kaspomát? | where is there an ATM? |  |
+| `88a4f09a8b` | אַתָּה מַכִּיר מִסְעָדָה טוֹבָה? | atá makír misadá tová? | do you know a good restaurant? (to a man) |  |
+| `e36856f18c` | מִסְעָדָה טוֹבָה? | misadá tová? | part of: do you know a good restaurant? |  |
+| `43581f72c0` | אַתְּ מַכִּירָה מִסְעָדָה טוֹבָה? | at makíra misadá tová? | do you know a good restaurant? (to a woman) |  |
+| `ed8a31e762` | שָׁוֶה לְבַקֵּר שָׁם? | shavé levakér sham? | is it worth visiting? |  |
+| `86569272fc` | לְבַקֵּר שָׁם? | levakér sham? | part of: is it worth visiting? |  |
+| `be405ef3e7` | בֵּית הַחוֹלִים | béit hacholím | the hospital |  |
+| `990ed7776c` | כֵּן, בְּמֶרְכַּז הָעִיר. | ken, bemerkáz haír. | conversation: Yes, in the city center. |  |
+| `783bb6da6f` | וְהָעִיר הָעַתִּיקָה? שָׁוֶה לְבַקֵּר שָׁם? | vehaír haatiká? shavé levakér sham? | conversation: And the Old City? Is it worth visiting? |  |
+| `3060893658` | בָּטַח! הַכּוֹתֶל, הַשּׁוּק... הַכֹּל. | batách! hakótel, hashúk... hakól. | conversation: Of course! The Wall, the market... everything. |  |
+| `e40cc79a8c` | שָׁם, לְיַד הַבַּנְק. | sham, leyád habánk. | conversation: There, next to the bank. |  |
+
+## Unit 27 · Problems and help
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `36b6c5d213` | יֵשׁ בְּעָיָה | yesh beayá | there's a problem |  |
+| `398e1dbc56` | זֶה לֹא עוֹבֵד | ze lo ovéd | it doesn't work |  |
+| `6221290255` | אַתָּה יָכוֹל לַעֲזוֹר לִי? | atá yachól laazór li? | can you help me? (to a man) |  |
+| `728493e004` | לַעֲזוֹר לִי? | laazór li? | part of: can you help me? |  |
+| `304bbdbefb` | אַתְּ יְכוֹלָה לַעֲזוֹר לִי? | at yecholá laazór li? | can you help me? (to a woman) |  |
+| `e6f3abadbe` | אִיבַּדְתִּי אֶת הַטֶּלֶפוֹן שֶׁלִּי | ibádti et hatélefon shelí | I lost my phone |  |
+| `befefdab6e` | הַטֶּלֶפוֹן שֶׁלִּי | hatélefon shelí | part of: I lost my phone |  |
+| `78d40fc6a4` | גָּנְבוּ לִי אֶת הָאַרְנָק | ganvú li et haarnák | my wallet was stolen |  |
+| `a3257b6648` | תִּתְקַשֵּׁר לַמִּשְׁטָרָה | titkashér lamishtará | call the police (to a man) |  |
+| `9bf7ed15ba` | תִּתְקַשְּׁרִי לַמִּשְׁטָרָה | titkashrí lamishtará | call the police (to a woman) |  |
+| `9c70021f13` | אֵיפֹה הַמִּקְלָט? | éifo hamiklát? | where is the shelter? |  |
+| `eff85ee983` | זְהִירוּת! | zehirút! | careful! |  |
+| `b84694807b` | סְלִיחָה, טָעוּת שֶׁלִּי | slichá, taút shelí | sorry, my mistake |  |
+| `45802844a0` | טָעוּת שֶׁלִּי | taút shelí | part of: sorry, my mistake |  |
+| `b7708734c0` | אֲנִי לֹא מְדַבֵּר עִבְרִית טוֹב | aní lo medabér ivrít tov | I don't speak Hebrew well |  |
+| `4313cc5944` | עִבְרִית טוֹב | ivrít tov | part of: I don't speak Hebrew well |  |
+| `cafba2f849` | סְלִיחָה, אַתְּ יְכוֹלָה לַעֲזוֹר לִי? | slichá, at yecholá laazór li? | conversation: Excuse me, can you help me? |  |
+| `dcbee1ded8` | בָּטַח. מָה קָרָה? | batách. ma kará? | conversation: Of course. What happened? |  |
+| `bfe279a5f2` | גָּנְבוּ לִי אֶת הָאַרְנָק. | ganvú li et haarnák. | conversation: My wallet was stolen. |  |
+| `d89fc95f7d` | אוֹי, חֲבָל! תִּתְקַשְּׁרִי לַמִּשְׁטָרָה. | oi, chavál! titkashrí lamishtará. | conversation: Oh, what a shame! Call the police. |  |
+| `fbc5dd5983` | אֲנִי לֹא מְדַבֵּר עִבְרִית טוֹב. | aní lo medabér ivrít tov. | conversation: I don't speak Hebrew well. |  |
+| `378c914932` | אֵין בְּעָיָה. אֲנִי אֶעֱזוֹר לָךְ. | ein beayá. aní eezór lach. | conversation: No problem. I'll help you. |  |
+
+## Unit 28 · Likes and opinions
+
+| File name | Hebrew | Romanization | Meaning | Recorded |
+|---|---|---|---|---|
+| `5df03a1dd8` | מָה אַתָּה חוֹשֵׁב? | ma atá choshév? | what do you think? (to a man) |  |
+| `b9deded4eb` | מָה אַתְּ חוֹשֶׁבֶת? | ma at choshévet? | what do you think? (to a woman) |  |
+| `7e12259888` | אֲנִי חוֹשֵׁב שֶׁזֶּה טוֹב | aní choshév sheze tov | I think it's good |  |
+| `b355cb60ec` | שֶׁזֶּה טוֹב | sheze tov | part of: I think it's good |  |
+| `be60fd9948` | זֶה מוֹצֵא חֵן בְּעֵינַיי | ze motzé chen beeináy | I like it |  |
+| `2a85cab233` | חֵן בְּעֵינַיי | chen beeináy | part of: I like it |  |
+| `46e00fbe85` | זֶה יָפֶה | ze yafé | it's beautiful |  |
+| `51eb74a796` | זֶה מְעַנְיֵן | ze meanyén | it's interesting |  |
+| `468d10cc30` | זֶה יוֹתֵר טוֹב | ze yotér tov | this is better |  |
+| `ad540ad025` | הֲכִי טוֹב | hachí tov | the best |  |
+| `782647d0be` | אֲנִי מַעֲדִיף קָפֶה | aní maadíf kafé | I prefer coffee |  |
+| `062a1f12a4` | זֶה לֹא חָשׁוּב | ze lo chashúv | it's not important |  |
+| `5f372b428b` | יוֹתֵר מִדַּי | yotér midáy | too much |  |
+| `fb61725ba0` | זֶה יָפֶה. זֶה מוֹצֵא חֵן בְּעֵינַיי. | ze yafé. ze motzé chen beeináy. | conversation: It is beautiful. I like it. |  |
+| `a9911ca2d9` | וְזֶה? | veze? | conversation: And this one? |  |
+| `e626a5d101` | זֶה מְעַנְיֵן, אֲבָל זֶה יוֹתֵר טוֹב. | ze meanyén, avál ze yotér tov. | conversation: This one is interesting, but that one is better. |  |
+| `5c9cf83883` | אֲנִי מַסְכִּים. זֶה הֲכִי טוֹב. | aní maskím. ze hachí tov. | conversation: I agree. That's the best. |  |
+| `47892800d9` | יַאלְלָה, בּוֹאִי נֵלֵךְ לְבֵית קָפֶה. | yálla, bói neléch lebéit kafé. | conversation: Come on, let's go to a café. |  |

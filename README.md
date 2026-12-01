@@ -18,7 +18,7 @@ You can help by:
 - **Recording phrases** on your phone, so learners hear a real voice instead of a computer.
   The lists to record are [docs/recording-male.md](docs/recording-male.md) (for a man) and
   [docs/recording-female.md](docs/recording-female.md) (for a woman).
-- **Checking phrases** for natural, everyday wording, in [app/course.js](app/course.js).
+- **Checking phrases** for natural, everyday wording: [docs/REVIEW.md](docs/REVIEW.md) explains how.
 - **Voicing a conversation** as one of the two people in a Talk lesson.
 
 To volunteer, write to **heber.galindo6@gmail.com**. Say how you'd like to help and whether you'd record
@@ -56,13 +56,19 @@ course can mix both while recordings come in.
 
 ## Status
 
-Phases 0 and 1 of the [roadmap](https://claude.ai/artifact/7Q9TvEwtM52rdgL3rJ3Du2) are done: Units 1 and 2
-(greetings, getting by) with Talk lessons, computer voices, follow-along text, both gender settings and
-native speaker audio. Next is the A1 course (about 25–30 units), then the alphabet with niqqud, then
-listening drills, roots and songs. The Letters, Listen and Song tabs are switched off until they have
-Hebrew content.
+- **Phases 0 and 1 (done):** the engine works for Hebrew. Computer voices, follow-along text right to
+  left, both gender settings, and native speaker audio.
+- **Phase 2 (written, needs native review):** the A1 course, 28 units and 311 phrases, each unit with a
+  Talk conversation. It covers greetings, numbers and shekels, the café, food, shopping, directions,
+  buses and taxis, the airport, the hotel, family, free time, days and time, weather, feelings, health,
+  the phone, Shabbat and holidays, faith, reactions, around town, problems and opinions.
+- **Next:** the alphabet with niqqud (Phase 3), then listening drills, roots and songs (Phase 4). The
+  Letters, Listen and Song tabs are switched off until they have Hebrew content.
 
-**Every phrase still needs checking by a native speaker.**
+**Every phrase still needs checking by a native speaker.** [docs/REVIEW.md](docs/REVIEW.md) explains
+what to check and lists the phrases to look at first.
+
+See the [roadmap](https://claude.ai/artifact/7Q9TvEwtM52rdgL3rJ3Du2).
 
 ## Project layout
 
@@ -71,7 +77,7 @@ index.html              the app (the home page)
 app/lang.js             everything about Hebrew the engine needs: codes, voices, gender forms
 app/course.js           course content: units and phrases  ← add material here
 app/dialogues.js        a conversation for each unit's Talk lesson
-app/lexicon.js          the meaning of each word, for the word card
+app/lexicon.js          the meaning of each word, for the word card (tools/check_course.js finds missing ones)
 app/etymology.js        where words come from (becomes the roots explorer)
 app/native-audio.js     which phrases have native recordings (written by tools/add_native.py)
 app/app.js              player, scheduling, speech, sessions (from the Thai course)
@@ -95,6 +101,7 @@ Add an item to a unit in `app/course.js`, with full vowel points and the stress 
 ```sh
 pip install edge-tts
 python tools/generate_audio.py      # computer voices for every new phrase and form
+node tools/check_course.js          # catch mistakes: romanization, gender marks, missing meanings
 node tools/recording_list.js        # update the volunteers' recording lists
 sh tools/bump.sh                    # new version, so installed apps update themselves
 ```
